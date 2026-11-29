@@ -130,7 +130,7 @@
   </section>
 
   <section class="card">
-    <h2>Anmeldelser</h2>
+    <h2>Anmeldelser og artikler</h2>
     <p class="hint">Lenker til anmeldelser og omtaler i hvert land.</p>
     <div class="table-wrap"><table id="table-reviews"></table></div>
   </section>
@@ -202,7 +202,7 @@
 
   // Reviews
   document.getElementById("table-reviews").innerHTML =
-    `<thead><tr><th>Land</th><th>Anmeldelser</th></tr></thead><tbody>` +
+    `<thead><tr><th>Land</th><th>Anmeldelser og artikler</th></tr></thead><tbody>` +
     land.map((l) => `<tr>
       <td><span class="country"><span class="sw" style="background:${colorOf(l.idx)}"></span>${l.navn}</span></td>
       <td>${(l.anmeldelser || []).length ? l.anmeldelser.map((r) => `<a href="${r.url}" target="_blank" rel="noopener">${r.kilde} ↗</a>`).join(" · ") : '<span class="muted">Ingen funnet ennå</span>'}</td>

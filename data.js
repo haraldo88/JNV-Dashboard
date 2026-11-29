@@ -32,7 +32,12 @@ window.JNV_DATA = {
         { kilde: "NRK", url: "https://www.nrk.no/artikkel/julenissens-verksted-sjarmerande-eventyrspenning-1531569" },
         { kilde: "Moviezine", url: "https://www.moviezine.no/anmeldelser/anmeldelse-julenissens-verksted-en-ny-norsk-juleslager" },
         { kilde: "Filmkikk", url: "https://filmkikk.no/anmeldelse.php?id=8915" },
-        { kilde: "Barnevakten", url: "https://www.barnevakten.no/film/julenissens-verksted/" }
+        { kilde: "Barnevakten", url: "https://www.barnevakten.no/film/julenissens-verksted/" },
+        { kilde: "Dagsavisen", url: "https://www.dagsavisen.no/kultur/julenissens-verksted-solid-og-trygg-julemoro-pa-kino/10622136" },
+        { kilde: "byAgder", url: "https://byagder.no/julenissens-verksted-skrev-norsk-kinohistorie-over-42-000-sa-filmen-pa-en-dag/" },
+        { kilde: "byDrammen", url: "https://bydrammen.no/julenissens-verksted-skrev-norsk-kinohistorie-over-42-000-sa-filmen-pa-en-dag/" },
+        { kilde: "Tara", url: "https://tara.no/kultur/jeg-startet-med-dette-prosjektet-da-jeg-forsto-at-fa-tor-a-synge-for-barna-sine" },
+        { kilde: "IMDb", url: "https://www.imdb.com/title/tt41475646/" }
       ]
     },
     {
@@ -98,9 +103,24 @@ window.JNV_DATA = {
       kilde: "https://www.kino.de/film/julenissens-verksted--01KT65VK1F2M24J25WASA8M5WP",
       trailer: { url: "https://www.kino.de/film/julenissens-verksted--01KT65VK1F2M24J25WASA8M5WP", tekst: "Trailer hos kino.de" },
       anmeldelser: [
-        { kilde: "Filmdienst", url: "https://www.filmdienst.de/film/details/626886/auf-der-suche-nach-der-weihnachtswerkstatt" },
+        { kilde: "Filmdienst", url: "https://www.filmdienst.de/film/details/626886/auf-der-suche-nach-der-weihnachtswerkstatt#filmkritik" },
         { kilde: "nord24", url: "https://www.nord24.de/kultur/auf-der-suche-nach-der-weihnachtswerkstatt-elfenalarm-nachts-432733.html" },
-        { kilde: "Jugend Filmjury", url: "https://www.jugend-filmjury.com/film/auf_der_suche_nach_der_weihnachtswerkstatt" }
+        { kilde: "Jugend Filmjury", url: "https://www.jugend-filmjury.com/film/auf_der_suche_nach_der_weihnachtswerkstatt" },
+        { kilde: "Stern", url: "https://www.stern.de/kultur/film/niedlicher-weihnachtsfilm--kinderkino---auf-der-suche-nach-der-weihnachtswerkstatt--38604136.html" },
+        { kilde: "Tagesspiegel", url: "https://www.tagesspiegel.de/gesellschaft/dpa-niedlicher-weihnachtsfilm-kinderkino-auf-der-suche-nach-der-weihnachtswerkstatt-16322245.html" },
+        { kilde: "Aachener Zeitung", url: "https://www.aachener-zeitung.de/medien/weihnachtszauber-fuer-die-kleinsten/165036718.html" },
+        { kilde: "Radio Essen", url: "https://www.radioessen.de/dpa/kinderkino-auf-der-suche-nach-der-weihnachtswerkstatt-2815832" },
+        { kilde: "TV Spielfilm", url: "https://www.tvspielfilm.de/kino/filmarchiv/film/auf-der-suche-nach-der-weihnachtswerkstatt,13408405,ApplicationMovie.html" },
+        { kilde: "Kino-Zeit", url: "https://www.kino-zeit.de/film-kritiken-trailer/auf-der-suche-nach-der-weihnachtswerkstatt-2026" },
+        { kilde: "Moviebreak", url: "https://www.moviebreak.de/film/julenissens-verksted" },
+        { kilde: "Cinechronik", url: "https://cinechronik.de/2026/11/19/auf-der-suche-nach-der-weihnachtswerkstatt/" },
+        { kilde: "Kinderfilmwelt", url: "https://www.kinderfilmwelt.de/filmpool/film/auf-der-suche-nach-der-weihnachtswerkstatt" },
+        { kilde: "Kinderkinobüro", url: "https://www.kinderkinobuero.de/filme/auf-der-suche-nach-der-weihnachtswerkstatt/" },
+        { kilde: "The Spot Media & Film", url: "https://the-spot-mediafilm.com/news/kinochartnews/weihnachtswerkstatt-rockt-norwegen" },
+        { kilde: "kinder.de (konkurranse)", url: "https://www.kinder.de/gewinnspiele-1/gewinnspiel-auf-der-suche-nach-der-weihnachtswerkstatt/" },
+        { kilde: "Daddyhero (konkurranse)", url: "https://www.daddyhero.de/auf-der-suche-nach-der-weihnachtswerkstatt-kinostart-gewinnspiel/" },
+        { kilde: "Instagram", url: "https://www.instagram.com/p/DgGGfSHlk7G/" },
+        { kilde: "Instagram (2)", url: "https://www.instagram.com/p/DgIqpPJDe2V/" }
       ]
     },
     {
