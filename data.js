@@ -77,7 +77,8 @@ window.JNV_DATA = {
       kilde: "https://www.bioguiden.se/",
       trailer: { url: "https://youtu.be/mxnVMOpO09M", tekst: "YouTube (svensk)" },
       anmeldelser: [
-        { kilde: "MovieZine", url: "https://www.moviezine.se/nyheter/ny-julfilm-charmar-kritikerna-ett-maste-for-barnfamiljer" }
+        { kilde: "MovieZine", url: "https://www.moviezine.se/nyheter/ny-julfilm-charmar-kritikerna-ett-maste-for-barnfamiljer" },
+        { kilde: "Metro Mode", url: "https://metromode.se/film-och-tv/ny-norsk-julfilm-tar-barnfamiljerna-till-jultomtens-hemliga-verkstad/" }
       ]
     },
     {
@@ -90,7 +91,11 @@ window.JNV_DATA = {
       kilde: "https://www.nfbio.dk/film/jagten-paa-julens-magi",
       trailer: { url: "https://www.youtube.com/watch?v=7Fhro1JmQjA", tekst: "YouTube" },
       anmeldelser: [
-        { kilde: "Filmmagasinet Ekko", url: "https://www.ekkofilm.dk/anmeldelser/jagten-pa-julens-magi/" }
+        { kilde: "Filmmagasinet Ekko", url: "https://www.ekkofilm.dk/anmeldelser/jagten-pa-julens-magi/" },
+        { kilde: "Kino.dk", url: "https://kino.dk/nyheder/i-ny-julefilm-minder-danske-stjerner-os-om-at-vi-ikke-behover-klare-alting-alene" },
+        { kilde: "Stemmerne", url: "https://stemmerne.dk/anbefaling-jagten-paa-julens-magi-en-fremragende-julefortaelling-for-hele-familien/" },
+        { kilde: "CPH Culture", url: "https://cphculture.dk/jagten-paa-julens-magi/" },
+        { kilde: "Apropos Magazine", url: "https://www.aproposmagazine.com/articles/anmeldelse-jagten-pa-julens-magi" }
       ]
     },
     {
