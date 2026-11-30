@@ -138,6 +138,17 @@ window.JNV_DATA = {
       kilde: "https://www.vivarto.pl/warsztat-swietego-mikolaja",
       trailer: { url: "https://www.youtube.com/watch?v=gjqPWUFwjKw", tekst: "YouTube (polsk)" },
       anmeldelser: []
+    },
+    {
+      kode: "CH", navn: "Sveits",
+      tittel: "Auf der Suche nach der Weihnachtswerkstatt",
+      premiere: "2026-11-12",
+      distributor: "Praesens-Film",
+      seere: { "2026-U46": 1144, "2026-U47": 1227 },
+      merknad: "Tall fra ProCinema (oppført som «Santa's Workshop»). ProCinema-uker går torsdag–onsdag: uke 46 her = 12.–18.11, uke 47 = 19.–25.11. Uke 47: 1 227 besøk (nr. 26, 21 lerreter), 2 371 akkumulert. Uke 46 = differanse (2 371 − 1 227). Ukelista gjelder «KeyCities». Filmsiden hos ProCinema viser 2 782 besøk totalt i Sveits per 30.11; differansen (411) for 26.11 og senere er ikke lagt inn før neste ukeliste.",
+      kilde: "https://procinema.ch/de/statistics/top50weekly/",
+      trailer: { url: "https://procinema.ch/de/statistics/filmdb/1024944.html", tekst: "Filmside hos ProCinema" },
+      anmeldelser: []
     }
   ]
 };
