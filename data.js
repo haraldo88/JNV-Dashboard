@@ -86,8 +86,8 @@ window.JNV_DATA = {
       tittel: "Jagten på julens magi",
       premiere: "2026-11-12",
       distributor: "Nordisk Film Distribution",
-      seere: { "2026-U46": 6385, "2026-U47": 5000 },
-      merknad: "11 385 besøkende totalt per 22.11, opplyst i e-post. Fordelingen per uke er estimert: 6 385 i premiereuka 12.–15.11 og 5 000 i uke 47 (16.–22.11). Tallene er ikke bekreftet av DFI.",
+      seere: { "2026-U46": 6385, "2026-U47": 5000, "2026-U48": 4867 },
+      merknad: "11 385 besøkende totalt per 22.11 og 16 252 solgte billetter totalt per 29.11, opplyst av brukeren. Fordelingen per uke er estimert: 6 385 i premiereuka 12.–15.11 og 5 000 i uke 47 (16.–22.11). Uke 48 = differanse (16 252 − 11 385) = 4 867. Tallene er ikke bekreftet av DFI.",
       kilde: "https://www.nfbio.dk/film/jagten-paa-julens-magi",
       trailer: { url: "https://www.youtube.com/watch?v=7Fhro1JmQjA", tekst: "YouTube" },
       anmeldelser: [
