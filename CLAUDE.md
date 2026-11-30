@@ -1,6 +1,6 @@
 # JNV dashboard – instruksjoner for Claude Code
 
-Statisk nettside (GitHub Pages) som viser kinobesøk for filmen «Julenissens verksted» i 8 land.
+Statisk nettside (GitHub Pages) som viser kinobesøk for filmen «Julenissens verksted» i 9 land.
 
 ## Filer
 - `index.html` – layout, stil og grafer (ren SVG, ingen biblioteker). Endres sjelden.
@@ -30,6 +30,8 @@ Statisk nettside (GitHub Pages) som viser kinobesøk for filmen «Julenissens ve
 - Polen: boxoffice.pl / distributør Vivarto
 - Sveits: procinema.ch/de/statistics/top50weekly/ (filmen heter «Santa's Workshop» der; filmside
   procinema.ch/de/statistics/filmdb/1024944.html). ProCinema-uker går torsdag–onsdag.
+- Tsjekkia: ufd.cz (TOP 20 ČR, månedsartikkel med XLS per uke, f.eks. ufd.cz/files/article/1580/top20-2026-48cz.xls).
+  Kolonnen «Min. týden diváci» = hele forrige uke (tor–ons), «Víkend diváci» = siste helg. Uker starter torsdag.
 
 ## Etter endring
 Åpne `index.html` i nettleseren og sjekk at tallene stemmer. Commit med en kort melding,
@@ -41,7 +43,7 @@ f.eks. «Oppdatert tall uke 47», og push til GitHub.
   NO *Julenissens verksted* 6.11 · SK *Santova čarovná dielňa* 5.11 · DK *Jagten på julens magi* 12.11 ·
   SE *Jakten på jultomtens verkstad* 13.11 · FI *Joulupukin salainen paja* 13.11 ·
   DE *Auf der Suche nach der Weihnachtswerkstatt* 26.11 ·
-  CH *Auf der Suche nach der Weihnachtswerkstatt* 12.11 · PL *Warsztat Świętego Mikołaja* 4.12.
+  CH *Auf der Suche nach der Weihnachtswerkstatt* 12.11 · CZ *Santova kouzelná dílna* 5.11 · PL *Warsztat Świętego Mikołaja* 4.12.
 - dfi.dk, filminstitutet.se og Bioguiden-PDF-ene blokkerer automatisk henting – be brukeren om
   skjermbilde eller fil når tall mangler.
 - Filmikamari sine tall er betalt – bruk ses.fi for Finland.

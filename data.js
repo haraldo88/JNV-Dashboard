@@ -149,6 +149,17 @@ window.JNV_DATA = {
       kilde: "https://procinema.ch/de/statistics/top50weekly/",
       trailer: { url: "https://procinema.ch/de/statistics/filmdb/1024944.html", tekst: "Filmside hos ProCinema" },
       anmeldelser: []
+    },
+    {
+      kode: "CZ", navn: "Tsjekkia",
+      tittel: "Santova kouzelná dílna",
+      premiere: "2026-11-05",
+      distributor: "Forum Film Czech",
+      seere: { "2026-U45": 4634, "2026-U46": 6052, "2026-U47": 2706, "2026-U48": 1128 },
+      merknad: "Tall fra UFD TOP 20 ČR (XLS per uke). Tsjekkiske uker går torsdag–onsdag: uke 45 her = 5.–11.11, uke 46 = 12.–18.11, uke 47 = 19.–25.11 («Min. týden diváci»). Åpningshelgen 5.–8.11: 4 088 (nr. 11, 90 kinoer). Uke 48 er bare helgen 26.–29.11 (1 128, nr. 17, 41 kinoer). Totalt 14 520 per 29.11.",
+      kilde: "https://ufd.cz/top-20-cr-listopad-november-2026",
+      trailer: { url: "https://ufd.cz/top-20-cr-listopad-november-2026", tekst: "UFD TOP 20 (ingen trailer lagt inn ennå)" },
+      anmeldelser: []
     }
   ]
 };
