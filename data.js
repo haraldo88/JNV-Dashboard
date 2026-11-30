@@ -7,7 +7,7 @@
 
 window.JNV_DATA = {
   film: "Julenissens verksted",
-  oppdatert: "2026-11-27",
+  oppdatert: "2026-11-30",
 
   // Uker som vises i grafen (rekkefølge = x-aksen)
   uker: [
@@ -72,8 +72,8 @@ window.JNV_DATA = {
       tittel: "Jakten på jultomtens verkstad",
       premiere: "2026-11-13",
       distributor: "Nordisk Film",
-      seere: {},
-      merknad: "Nr. 7 på Biotoppen uke 46. Besøkstall ikke offentlig tilgjengelig.",
+      seere: { "2026-U46": 5355, "2026-U47": 7007, "2026-U48": 3180 },
+      merknad: "Tall fra Nordisk Film, opplyst i e-post. 12 362 besøkende totalt per 22.11 og 15 542 totalt per 29.11. Uke 47: 7 007 i helgen 20.–22.11. Uke 48: 2 972 i helgen 27.–29.11, mens differansen i kumulativt tall per 29.11 mot 22.11 gir 3 180 for hele uka. Uke 46 er estimert som 12 362 − 7 007 = 5 355. Nr. 7 på Biotoppen uke 46.",
       kilde: "https://www.bioguiden.se/",
       trailer: { url: "https://youtu.be/mxnVMOpO09M", tekst: "YouTube (svensk)" },
       anmeldelser: [
@@ -86,8 +86,8 @@ window.JNV_DATA = {
       tittel: "Jagten på julens magi",
       premiere: "2026-11-12",
       distributor: "Nordisk Film Distribution",
-      seere: {},
-      merknad: "Billettall fra DFI ikke tilgjengelig ennå.",
+      seere: { "2026-U46": 6385, "2026-U47": 5000 },
+      merknad: "11 385 besøkende totalt per 22.11, opplyst i e-post. Fordelingen per uke er estimert: 6 385 i premiereuka 12.–15.11 og 5 000 i uke 47 (16.–22.11). Tallene er ikke bekreftet av DFI.",
       kilde: "https://www.nfbio.dk/film/jagten-paa-julens-magi",
       trailer: { url: "https://www.youtube.com/watch?v=7Fhro1JmQjA", tekst: "YouTube" },
       anmeldelser: [
