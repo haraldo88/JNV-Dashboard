@@ -44,7 +44,9 @@ fi
 MSG="$(node -e '
   global.window = {}; require("./data.js");
   const d = window.JNV_DATA;
-  if (!d || !Array.isArray(d.uker) || !d.uker.length || !Array.isArray(d.land) || d.land.length !== 7) throw new Error("Ugyldig data.js");
+  // Antall land skal ikke endres av den daglige jobben – sammenlign med siste commit
+  const forrige = {}; new Function("window", require("child_process").execSync("git show HEAD:data.js", { encoding: "utf8" }))(forrige);
+  if (!d || !Array.isArray(d.uker) || !d.uker.length || !Array.isArray(d.land) || d.land.length !== forrige.JNV_DATA.land.length) throw new Error("Ugyldig data.js");
   console.log("Oppdatert tall " + d.uker[d.uker.length - 1].navn.toLowerCase());
 ')" || { echo "data.js er ugyldig – ruller tilbake."; git checkout -- data.js; exit 1; }
 

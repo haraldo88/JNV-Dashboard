@@ -7,7 +7,7 @@
 
 window.JNV_DATA = {
   film: "Julenissens verksted",
-  oppdatert: "2026-11-30",
+  oppdatert: "2026-12-01",
 
   // Uker som vises i grafen (rekkefølge = x-aksen)
   uker: [
@@ -45,8 +45,8 @@ window.JNV_DATA = {
       tittel: "Santova čarovná dielňa",
       premiere: "2026-11-05",
       distributor: "Forum Film Slovakia",
-      seere: { "2026-U45": 5205, "2026-U46": 2587, "2026-U47": 2568 },
-      merknad: "UFD-uker starter torsdag (5.11 og 12.11). Uke 47 = differanse i akkumulert (10 360 − 7 792) fra UFD-lista 19.11, dvs. 16.–22. nov.",
+      seere: { "2026-U45": 5205, "2026-U46": 2875, "2026-U47": 2823, "2026-U48": 1087 },
+      merknad: "Tall fra UFD-listene (PDF) 12.11, 19.11 og 26.11. UFD-uker går torsdag–onsdag: uke 45 her = 5.–11.11, uke 46 = 12.–18.11, uke 47 = 19.–25.11 (kolonnen «Min. týždeň divákov»). Uke 48 er bare helgen 26.–29.11 (1 087, nr. 9, 25 kinoer). Totalt 11 990 per 29.11. Uke 46 og 47 er rettet 1.12 (tidligere 2 587 og 2 568, som var helgetall/differanser).",
       kilde: "https://www.ufd.sk/aktualny-top-20/",
       trailer: { url: "https://www.forumfilm.sk/santova-carovna-dielna", tekst: "Trailer hos Forum Film" },
       anmeldelser: [
@@ -59,8 +59,8 @@ window.JNV_DATA = {
       tittel: "Joulupukin salainen paja",
       premiere: "2026-11-13",
       distributor: "Nordisk Film Finland",
-      seere: { "2026-U46": 3506, "2026-U47": 3815 },
-      merknad: "Uke 46: åpningshelgen 13.–15. nov (5. plass, 72 kinoer). Uke 47 = differanse i akkumulert (7 321 − 3 506); helgen 20.–22. nov: 2 796 (5. plass, 67 kinoer).",
+      seere: { "2026-U46": 3506, "2026-U47": 3815, "2026-U48": 3061 },
+      merknad: "Uke 46: åpningshelgen 13.–15. nov (5. plass, 72 kinoer). Uke 47 = differanse i akkumulert (7 321 − 3 506); helgen 20.–22. nov: 2 796 (5. plass, 67 kinoer). Uke 48 = differanse (10 382 − 7 321) = 3 061; 10 382 besøkende totalt per 29.11, opplyst av brukeren.",
       kilde: "https://www.ses.fi/ajankohtaista/top-20-nalkapeli-elonkorjuun-sarastus-avasi-listakarjessa/",
       trailer: { url: "https://www.youtube.com/watch?v=X5Gf3rpxKhE", tekst: "YouTube (finsk)" },
       anmeldelser: [
@@ -103,8 +103,8 @@ window.JNV_DATA = {
       tittel: "Auf der Suche nach der Weihnachtswerkstatt",
       premiere: "2026-11-26",
       distributor: "Capelight Pictures",
-      seere: {},
-      merknad: "Ikke hatt premiere ennå. Tall kommer via FFA.",
+      seere: { "2026-U48": 21407 },
+      merknad: "Tall fra insidekino.de (Top 20 Deutschland, helgen 26.–29.11): 19 527 besøk torsdag–søndag (nr. 10, 433 kinoer), 21 407 totalt per 29.11. Uke 48 = totalen, som også tar med 1 880 besøk før torsdag (trolig førpremierer). Ikke bekreftet av FFA ennå.",
       kilde: "https://www.kino.de/film/julenissens-verksted--01KT65VK1F2M24J25WASA8M5WP",
       trailer: { url: "https://www.kino.de/film/julenissens-verksted--01KT65VK1F2M24J25WASA8M5WP", tekst: "Trailer hos kino.de" },
       anmeldelser: [

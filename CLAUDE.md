@@ -25,7 +25,8 @@ Statisk nettside (GitHub Pages) som viser kinobesøk for filmen «Julenissens ve
 - Sverige: bioguiden.se (Biotoppen), filminstitutet.se
 - Danmark: dfi.dk (aktuelt billetsalg), kino.dk
 - Finland: ses.fi (Top 20 / katsojaluvut), filmikamari.fi
-- Tyskland: FFA (ffa.de)
+- Tyskland: FFA (ffa.de), insidekino.de (helgetopp, f.eks. insidekino.de/DTop10/26/DTop2026NOV26.htm –
+  «Besucher bis Sonntag» = akkumulert)
 - Slovakia: ufd.sk (aktuálny top 20)
 - Polen: boxoffice.pl / distributør Vivarto
 - Sveits: procinema.ch/de/statistics/top50weekly/ (filmen heter «Santa's Workshop» der; filmside
