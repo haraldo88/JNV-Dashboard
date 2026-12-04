@@ -7,7 +7,7 @@
 
 window.JNV_DATA = {
   film: "Julenissens verksted",
-  oppdatert: "2026-12-01",
+  oppdatert: "2026-12-04",
 
   // Uker som vises i grafen (rekkefølge = x-aksen)
   uker: [
@@ -24,8 +24,8 @@ window.JNV_DATA = {
       tittel: "Julenissens verksted",
       premiere: "2026-11-06",
       distributor: "Nordisk Film Distribusjon",
-      seere: { "2026-U45": 59179, "2026-U46": 40658, "2026-U47": 39352, "2026-U48": 27467 },
-      merknad: "Uke 45 inkl. førpremierer. Uke 46 = differanse mellom akkumulerte tall (99 837 − 59 179). Uke 47 = differanse (139 189 − 99 837); 139 189 er «Tot. besøk» per 22.11 fra kino.no (justert 26.11, tidligere 139 250 og 138 323). Uke 48 = differanse (166 656 − 139 189) = 27 467; kino.no viser 20 624 besøk i helgen 27.–29.11 og 166 656 som «Tot. besøk» per 29.11.",
+      seere: { "2026-U45": 59179, "2026-U46": 40658, "2026-U47": 39352, "2026-U48": 28176 },
+      merknad: "Uke 45 inkl. førpremierer. Uke 46 = differanse mellom akkumulerte tall (99 837 − 59 179). Uke 47 = differanse (139 189 − 99 837); 139 189 er «Tot. besøk» per 22.11 fra kino.no (justert 26.11, tidligere 139 250 og 138 323). Uke 48 = differanse (167 365 − 139 189) = 28 176; kino.no viste 2.12 21 333 besøk i helgen 27.–29.11 og 167 365 som «Tot. besøk» per 29.11 (rettet fra 20 624 og 166 656).",
       kilde: "https://kino.no/tallogfakta/",
       trailer: { url: "https://www.nfkino.no/film/julenissens-verksted", tekst: "Trailer hos Nordisk Film Kino" },
       anmeldelser: [
@@ -60,8 +60,8 @@ window.JNV_DATA = {
       premiere: "2026-11-13",
       distributor: "Nordisk Film Finland",
       seere: { "2026-U46": 3506, "2026-U47": 3815, "2026-U48": 3061 },
-      merknad: "Uke 46: åpningshelgen 13.–15. nov (5. plass, 72 kinoer). Uke 47 = differanse i akkumulert (7 321 − 3 506); helgen 20.–22. nov: 2 796 (5. plass, 67 kinoer). Uke 48 = differanse (10 382 − 7 321) = 3 061; 10 382 besøkende totalt per 29.11, opplyst av brukeren.",
-      kilde: "https://www.ses.fi/ajankohtaista/top-20-nalkapeli-elonkorjuun-sarastus-avasi-listakarjessa/",
+      merknad: "Uke 46: åpningshelgen 13.–15. nov (5. plass, 72 kinoer). Uke 47 = differanse i akkumulert (7 321 − 3 506); helgen 20.–22. nov: 2 796 (5. plass, 67 kinoer). Uke 48 = differanse (10 382 − 7 321) = 3 061; helgen 27.–29.11: 2 290 (8. plass, 72 kinoer), 10 382 totalt per 29.11 (bekreftet av SES Top 20 30.11).",
+      kilde: "https://www.ses.fi/ajankohtaista/top-20-viikonlopun-ensi-iltasuman-elokuvista-korkeimmalle-ylsi-billie-maailmojen-valissa/",
       trailer: { url: "https://www.youtube.com/watch?v=X5Gf3rpxKhE", tekst: "YouTube (finsk)" },
       anmeldelser: [
         { kilde: "Filminurkka (YouTube)", url: "https://www.youtube.com/watch?v=jnvtEh05Ah4" }
@@ -144,8 +144,8 @@ window.JNV_DATA = {
       tittel: "Auf der Suche nach der Weihnachtswerkstatt",
       premiere: "2026-11-12",
       distributor: "Praesens-Film",
-      seere: { "2026-U46": 1144, "2026-U47": 1227 },
-      merknad: "Tall fra ProCinema (oppført som «Santa's Workshop»). ProCinema-uker går torsdag–onsdag: uke 46 her = 12.–18.11, uke 47 = 19.–25.11. Uke 47: 1 227 besøk (nr. 26, 21 lerreter), 2 371 akkumulert. Uke 46 = differanse (2 371 − 1 227). Ukelista gjelder «KeyCities». Filmsiden hos ProCinema viser 2 782 besøk totalt i Sveits per 30.11; differansen (411) for 26.11 og senere er ikke lagt inn før neste ukeliste.",
+      seere: { "2026-U46": 1144, "2026-U47": 1227, "2026-U48": 475 },
+      merknad: "Tall fra ProCinema (oppført som «Santa's Workshop»), ukelista for KeyCities. ProCinema-uker går torsdag–onsdag: uke 46 her = 12.–18.11, uke 47 = 19.–25.11, uke 48 = 26.11.–2.12. Uke 47: 1 227 (nr. 26, 21 lerreter). Uke 48: 475 (nr. 41, 24 lerreter), 2 846 akkumulert i KeyCities. Uke 46 = differanse (2 371 − 1 227). Filmsiden hos ProCinema viser 3 526 besøk totalt for hele Sveits per 4.12; tallene her er lavere fordi ukelista bare gjelder KeyCities.",
       kilde: "https://procinema.ch/de/statistics/top50weekly/",
       trailer: { url: "https://procinema.ch/de/statistics/filmdb/1024944.html", tekst: "Filmside hos ProCinema" },
       anmeldelser: []
