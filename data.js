@@ -14,7 +14,8 @@ window.JNV_DATA = {
     { id: "2026-U45", navn: "Uke 45", periode: "2.–8. nov" },
     { id: "2026-U46", navn: "Uke 46", periode: "9.–15. nov" },
     { id: "2026-U47", navn: "Uke 47", periode: "16.–22. nov" },
-    { id: "2026-U48", navn: "Uke 48", periode: "23.–29. nov" }
+    { id: "2026-U48", navn: "Uke 48", periode: "23.–29. nov" },
+    { id: "2026-U49", navn: "Uke 49", periode: "30. nov–6. des" }
   ],
 
   // Fast rekkefølge = fast farge per land. Ikke endre rekkefølgen.
@@ -24,9 +25,9 @@ window.JNV_DATA = {
       tittel: "Julenissens verksted",
       premiere: "2026-11-06",
       distributor: "Nordisk Film Distribusjon",
-      seere: { "2026-U45": 59179, "2026-U46": 40658, "2026-U47": 39352, "2026-U48": 28176 },
-      merknad: "Uke 45 inkl. førpremierer. Uke 46 = differanse mellom akkumulerte tall (99 837 − 59 179). Uke 47 = differanse (139 189 − 99 837); 139 189 er «Tot. besøk» per 22.11 fra kino.no (justert 26.11, tidligere 139 250 og 138 323). Uke 48 = differanse (167 365 − 139 189) = 28 176; kino.no viste 2.12 21 333 besøk i helgen 27.–29.11 og 167 365 som «Tot. besøk» per 29.11 (rettet fra 20 624 og 166 656).",
-      kilde: "https://kino.no/tallogfakta/",
+      seere: { "2026-U45": 59719, "2026-U46": 40941, "2026-U47": 38520, "2026-U48": 28342, "2026-U49": 34425 },
+      merknad: "Kilde fra 7.12: Filmweb Kinotoppen (helg). Filmweb gir «Totalt» akkumulert per søndag; ukas tall = differanse mot forrige søndag. Totalt per søndag: 8.11 59 719 (inkl. førpremierer), 15.11 100 660, 22.11 139 180, 29.11 167 522, 6.12 201 947. Helgetall: 56 503, 34 485, 30 073, 21 490, 26 777. Uke 45–48 er regnet om fra kino.no-tall til Filmweb-tall 7.12 (små avvik, f.eks. 167 365 hos kino.no mot 167 522 hos Filmweb per 29.11).",
+      kilde: "https://www.filmweb.no/kinotoppen",
       trailer: { url: "https://www.nfkino.no/film/julenissens-verksted", tekst: "Trailer hos Nordisk Film Kino" },
       anmeldelser: [
         { kilde: "NRK", url: "https://www.nrk.no/artikkel/julenissens-verksted-sjarmerande-eventyrspenning-1531569" },

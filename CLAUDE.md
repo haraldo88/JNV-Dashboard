@@ -21,7 +21,11 @@ Statisk nettside (GitHub Pages) som viser kinobesøk for filmen «Julenissens ve
 - Bruk bare tall fra kildene under. Ikke finn på tall; la `seere: {}` stå tom hvis tall mangler.
 
 ## Kilder
-- Norge: kino.no/tallogfakta/ (Kinotoppen: helgetall og «Tot. besøk» per film)
+- Norge: filmweb.no/kinotoppen (helgetall «Besøk» og akkumulert «Totalt» per film). Siden lages med
+  JavaScript, så hent tallene fra Filmwebs GraphQL-API med GET (fungerer med WebFetch):
+  `https://movieinfoqs.filmweb.no/graphql?query={movieQuery{getMovieChart(date:"2026-12-07",chartType:"weekend",max:50){periodStart periodEnd movieChartItem{admissions admissionsToDate weeksOnList movie{title}}}}}`
+  `date` = en dag etter helgen du vil ha (gir siste helg før datoen). `admissionsToDate` = totalt per søndag.
+  Ukas tall = totalt denne søndagen minus totalt forrige søndag. (`chartType:"week"` går fredag–torsdag og passer ikke ISO-uker.)
 - Sverige: bioguiden.se (Biotoppen), filminstitutet.se
 - Danmark: dfi.dk (aktuelt billetsalg), kino.dk
 - Finland: ses.fi (Top 20 / katsojaluvut), filmikamari.fi
