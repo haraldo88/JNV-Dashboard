@@ -7,7 +7,7 @@
 
 window.JNV_DATA = {
   film: "Julenissens verksted",
-  oppdatert: "2026-12-04",
+  oppdatert: "2026-12-07",
 
   // Uker som vises i grafen (rekkefølge = x-aksen)
   uker: [
@@ -37,7 +37,11 @@ window.JNV_DATA = {
         { kilde: "byAgder", url: "https://byagder.no/julenissens-verksted-skrev-norsk-kinohistorie-over-42-000-sa-filmen-pa-en-dag/" },
         { kilde: "byDrammen", url: "https://bydrammen.no/julenissens-verksted-skrev-norsk-kinohistorie-over-42-000-sa-filmen-pa-en-dag/" },
         { kilde: "Tara", url: "https://tara.no/kultur/jeg-startet-med-dette-prosjektet-da-jeg-forsto-at-fa-tor-a-synge-for-barna-sine" },
-        { kilde: "IMDb", url: "https://www.imdb.com/title/tt41475646/" }
+        { kilde: "IMDb", url: "https://www.imdb.com/title/tt41475646/" },
+        { kilde: "Moviezine (Kinotoppen)", url: "https://www.moviezine.no/nyheter/pensjonssuksessen-ma-se-seg-slatt-norsk-julefilm-overtar-kinotronen" },
+        { kilde: "Rushprint", url: "https://rushprint.no/2026/11/tre-norske-filmer-overst-pa-kinotoppen-2/" },
+        { kilde: "SMP (NTB)", url: "https://www.smp.no/kultur/n/wdEoxL/julenissens-verksted-satte-rekord-paa-kinodagen" },
+        { kilde: "Filmweb", url: "https://www.filmweb.no/filmnytt/sissel-kyrkjebo-qvisten-ny-julefilm" }
       ]
     },
     {
@@ -51,7 +55,9 @@ window.JNV_DATA = {
       trailer: { url: "https://www.forumfilm.sk/santova-carovna-dielna", tekst: "Trailer hos Forum Film" },
       anmeldelser: [
         { kilde: "ČSFD", url: "https://www.csfd.sk/film/1789666-santova-carovna-dielna/prehlad/" },
-        { kilde: "Feminity (Zoznam)", url: "https://feminity.zoznam.sk/cl/2005520/9540767/Najkrajsi-vianocny-darcek-do-papiera-nezabalite--Presvedci-vas-o-tom-nova-rozpravka" }
+        { kilde: "Feminity (Zoznam)", url: "https://feminity.zoznam.sk/cl/2005520/9540767/Najkrajsi-vianocny-darcek-do-papiera-nezabalite--Presvedci-vas-o-tom-nova-rozpravka" },
+        { kilde: "Mediaklik", url: "https://www.mediaklik.sk/filmy/clanok/2065115-slovaci-sa-dockaju-novej-vianocnej-rozpravky-do-kin-dorazi-uz-o-par-dni-jej-pribeh-ukryva-velke-tajomstvo" },
+        { kilde: "Kinofilmy.sk", url: "https://www.kinofilmy.sk/filmy/santova-carovna-dielna/" }
       ]
     },
     {
@@ -64,7 +70,8 @@ window.JNV_DATA = {
       kilde: "https://www.ses.fi/ajankohtaista/top-20-viikonlopun-ensi-iltasuman-elokuvista-korkeimmalle-ylsi-billie-maailmojen-valissa/",
       trailer: { url: "https://www.youtube.com/watch?v=X5Gf3rpxKhE", tekst: "YouTube (finsk)" },
       anmeldelser: [
-        { kilde: "Filminurkka (YouTube)", url: "https://www.youtube.com/watch?v=jnvtEh05Ah4" }
+        { kilde: "Filminurkka (YouTube)", url: "https://www.youtube.com/watch?v=jnvtEh05Ah4" },
+        { kilde: "Muropaketti", url: "https://muropaketti.com/elokuvat/elokuvauutiset/veri-lentaa-eika-rauhasta-ole-tietoakaan-syksyn-uusissa-jouluelokuvissa-joulupukki-on-vampyyri-ja-tappaa-pahiksia/" }
       ]
     },
     {
@@ -78,7 +85,8 @@ window.JNV_DATA = {
       trailer: { url: "https://youtu.be/mxnVMOpO09M", tekst: "YouTube (svensk)" },
       anmeldelser: [
         { kilde: "MovieZine", url: "https://www.moviezine.se/nyheter/ny-julfilm-charmar-kritikerna-ett-maste-for-barnfamiljer" },
-        { kilde: "Metro Mode", url: "https://metromode.se/film-och-tv/ny-norsk-julfilm-tar-barnfamiljerna-till-jultomtens-hemliga-verkstad/" }
+        { kilde: "Metro Mode", url: "https://metromode.se/film-och-tv/ny-norsk-julfilm-tar-barnfamiljerna-till-jultomtens-hemliga-verkstad/" },
+        { kilde: "Feber", url: "https://feber.se/film/flicka-letar-efter-tomten-i-jakten-pa-jultomtens-verkstad/498172/" }
       ]
     },
     {
@@ -95,7 +103,8 @@ window.JNV_DATA = {
         { kilde: "Kino.dk", url: "https://kino.dk/nyheder/i-ny-julefilm-minder-danske-stjerner-os-om-at-vi-ikke-behover-klare-alting-alene" },
         { kilde: "Stemmerne", url: "https://stemmerne.dk/anbefaling-jagten-paa-julens-magi-en-fremragende-julefortaelling-for-hele-familien/" },
         { kilde: "CPH Culture", url: "https://cphculture.dk/jagten-paa-julens-magi/" },
-        { kilde: "Apropos Magazine", url: "https://www.aproposmagazine.com/articles/anmeldelse-jagten-pa-julens-magi" }
+        { kilde: "Apropos Magazine", url: "https://www.aproposmagazine.com/articles/anmeldelse-jagten-pa-julens-magi" },
+        { kilde: "Filmsiden", url: "https://filmsiden.dk/trailers/trailer-til-jagten-paa-julens-magi/" }
       ]
     },
     {
@@ -125,7 +134,10 @@ window.JNV_DATA = {
         { kilde: "kinder.de (konkurranse)", url: "https://www.kinder.de/gewinnspiele-1/gewinnspiel-auf-der-suche-nach-der-weihnachtswerkstatt/" },
         { kilde: "Daddyhero (konkurranse)", url: "https://www.daddyhero.de/auf-der-suche-nach-der-weihnachtswerkstatt-kinostart-gewinnspiel/" },
         { kilde: "Instagram", url: "https://www.instagram.com/p/DgGGfSHlk7G/" },
-        { kilde: "Instagram (2)", url: "https://www.instagram.com/p/DgIqpPJDe2V/" }
+        { kilde: "Instagram (2)", url: "https://www.instagram.com/p/DgIqpPJDe2V/" },
+        { kilde: "familie.de (anmeldelse)", url: "https://www.familie.de/familienleben/auf-der-suche-nach-der-weihnachtswerkstatt-endlich-ein-weihnachtsfilm-mit-fsk-0-und-einem-persoenlichen-aufreger--01M8R751W44QNBX5TP2BRYKQHQ" },
+        { kilde: "Vision Kino", url: "https://www.visionkino.de/filmtipps/auf-der-suche-nach-der-weihnachtswerkstatt/" },
+        { kilde: "Filmstarts", url: "https://www.filmstarts.de/nachrichten/1000229603.html" }
       ]
     },
     {
@@ -137,7 +149,9 @@ window.JNV_DATA = {
       merknad: "Ikke hatt premiere ennå.",
       kilde: "https://www.vivarto.pl/warsztat-swietego-mikolaja",
       trailer: { url: "https://www.youtube.com/watch?v=gjqPWUFwjKw", tekst: "YouTube (polsk)" },
-      anmeldelser: []
+      anmeldelser: [
+        { kilde: "dlalejdis.pl", url: "https://dlalejdis.pl/artykuly/warsztat-swietego-mikolaja-to-idealny-prezent-na-mikolajkowy-weekend" }
+      ]
     },
     {
       kode: "CH", navn: "Sveits",
@@ -147,8 +161,10 @@ window.JNV_DATA = {
       seere: { "2026-U46": 1144, "2026-U47": 1227, "2026-U48": 475 },
       merknad: "Tall fra ProCinema (oppført som «Santa's Workshop»), ukelista for KeyCities. ProCinema-uker går torsdag–onsdag: uke 46 her = 12.–18.11, uke 47 = 19.–25.11, uke 48 = 26.11.–2.12. Uke 47: 1 227 (nr. 26, 21 lerreter). Uke 48: 475 (nr. 41, 24 lerreter), 2 846 akkumulert i KeyCities. Uke 46 = differanse (2 371 − 1 227). Filmsiden hos ProCinema viser 3 526 besøk totalt for hele Sveits per 4.12; tallene her er lavere fordi ukelista bare gjelder KeyCities.",
       kilde: "https://procinema.ch/de/statistics/top50weekly/",
-      trailer: { url: "https://procinema.ch/de/statistics/filmdb/1024944.html", tekst: "Filmside hos ProCinema" },
-      anmeldelser: []
+      trailer: { url: "https://www.youtube.com/watch?v=cbEs5yxAta4", tekst: "YouTube (tysk, KinoCheck)" },
+      anmeldelser: [
+        { kilde: "Praesens-Film (distributør)", url: "https://praesens.com/praesens-pro-presse/katalog/santas-workshop/" }
+      ]
     },
     {
       kode: "CZ", navn: "Tsjekkia",
@@ -158,8 +174,11 @@ window.JNV_DATA = {
       seere: { "2026-U45": 4634, "2026-U46": 6052, "2026-U47": 2706, "2026-U48": 1128 },
       merknad: "Tall fra UFD TOP 20 ČR (XLS per uke). Tsjekkiske uker går torsdag–onsdag: uke 45 her = 5.–11.11, uke 46 = 12.–18.11, uke 47 = 19.–25.11 («Min. týden diváci»). Åpningshelgen 5.–8.11: 4 088 (nr. 11, 90 kinoer). Uke 48 er bare helgen 26.–29.11 (1 128, nr. 17, 41 kinoer). Totalt 14 520 per 29.11.",
       kilde: "https://ufd.cz/top-20-cr-listopad-november-2026",
-      trailer: { url: "https://ufd.cz/top-20-cr-listopad-november-2026", tekst: "UFD TOP 20 (ingen trailer lagt inn ennå)" },
-      anmeldelser: []
+      trailer: { url: "https://www.youtube.com/watch?v=5UTKlmEG4Q4", tekst: "YouTube (tsjekkisk, Forum Film)" },
+      anmeldelser: [
+        { kilde: "Totalfilm.cz", url: "https://www.totalfilm.cz/2026/11/santova-kouzelna-dilna-zve-na-vanocni-vypravu-za-tajemstvim-ztracene-rukavice/" },
+        { kilde: "eDěčínsko", url: "https://edecinsko.cz/zpravy/co-se-chysta/91355-santova-kouzelna-dilna-filmove-vanocni-kouzlo-ma-ceskou-premieru-uz-zitra" }
+      ]
     }
   ]
 };
