@@ -190,6 +190,46 @@ window.JNV_DATA = {
       merknad: "9 131 besøk totalt per 6.12, opplyst av brukeren 8.12. Fordeling per uke er ikke kjent, så hele totalen er lagt i uke 49. Premieredato er antatt lik Tyskland (26.11), ikke bekreftet.",
       kilde: "https://www.insidekino.de/",
       anmeldelser: []
+    },
+    {
+      kode: "LV", navn: "Latvia",
+      tittel: "Ziemassvētku vecīša darbnīca",
+      premiere: "2026-12-04",
+      distributor: "Ukjent",
+      seere: {},
+      merknad: "I kino fra 4.12 ifølge Biļešu Serviss (visninger på KINO LORA i Sigulda 4.–6.12). Besøkstall ikke funnet ennå.",
+      kilde: "https://www.bilesuserviss.lv/series/JZ747M32S6/ziemassvetku-vecisa-darbnica",
+      anmeldelser: []
+    },
+    {
+      kode: "LT", navn: "Litauen",
+      tittel: "Kalėdų Senelio dirbtuvės",
+      premiere: "2026-12-11",
+      distributor: "UAB «Garsų pasaulio įrašai»",
+      seere: {},
+      merknad: "Premiere 11.12 (Apollo Kinas). Dubbet til litauisk. Distributør ifølge Lietuvos kino centras sitt filmregister.",
+      kilde: "https://www.lkc.lt/filmu-registro-irasas/kaledu-senelio-dirbtuves-4889",
+      anmeldelser: []
+    },
+    {
+      kode: "EE", navn: "Estland",
+      tittel: "Jõuluvana töökoda",
+      premiere: "2026-12-11",
+      distributor: "Ukjent",
+      seere: {},
+      merknad: "Premiere 11.12 ifølge Apollo Kino, Cinamon og GPI Cinema. Dubbet til estisk. Noen visninger hos Apollo i Tallinn allerede 5.12 (trolig spesialvisninger).",
+      kilde: "https://www.apollokino.ee/movies",
+      anmeldelser: []
+    },
+    {
+      kode: "GR", navn: "Hellas",
+      tittel: "Το Εργαστήρι του Άγιου Βασίλη",
+      premiere: "2026-12-17",
+      distributor: "Ukjent",
+      seere: {},
+      merknad: "Premiere 17.12 (dubbet versjon, Victoria Cinema). Oppført hos Odeon Hellas, Cine Orfeas (fra 24.12), Rex i Agios Nikolaos på Kreta (26.–30.12, ticketBOX.gr) og Cine Center Kalamata. Opplyst av brukeren 8.12.",
+      kilde: "https://www.ticketbox.gr/",
+      anmeldelser: []
     }
   ]
 };
