@@ -80,8 +80,8 @@ window.JNV_DATA = {
       tittel: "Jakten på jultomtens verkstad",
       premiere: "2026-11-13",
       distributor: "Nordisk Film",
-      seere: { "2026-U46": 5355, "2026-U47": 7007, "2026-U48": 3180 },
-      merknad: "Tall fra Nordisk Film, opplyst i e-post. 12 362 besøkende totalt per 22.11 og 15 542 totalt per 29.11. Uke 47: 7 007 i helgen 20.–22.11. Uke 48: 2 972 i helgen 27.–29.11, mens differansen i kumulativt tall per 29.11 mot 22.11 gir 3 180 for hele uka. Uke 46 er estimert som 12 362 − 7 007 = 5 355. Nr. 7 på Biotoppen uke 46.",
+      seere: { "2026-U46": 5355, "2026-U47": 7007, "2026-U48": 3180, "2026-U49": 2866 },
+      merknad: "Tall fra Nordisk Film, opplyst i e-post. 12 362 besøkende totalt per 22.11 og 15 542 totalt per 29.11. Uke 47: 7 007 i helgen 20.–22.11. Uke 48: 2 972 i helgen 27.–29.11, mens differansen i kumulativt tall per 29.11 mot 22.11 gir 3 180 for hele uka. Uke 49 = differanse (18 408 − 15 542) = 2 866; 18 408 totalt per 6.12, opplyst av brukeren 8.12. Uke 46 er estimert som 12 362 − 7 007 = 5 355. Nr. 7 på Biotoppen uke 46.",
       kilde: "https://www.bioguiden.se/",
       trailer: { url: "https://youtu.be/mxnVMOpO09M", tekst: "YouTube (svensk)" },
       anmeldelser: [
@@ -95,8 +95,8 @@ window.JNV_DATA = {
       tittel: "Jagten på julens magi",
       premiere: "2026-11-12",
       distributor: "Nordisk Film Distribution",
-      seere: { "2026-U46": 6385, "2026-U47": 5000, "2026-U48": 4867 },
-      merknad: "11 385 besøkende totalt per 22.11 og 16 252 solgte billetter totalt per 29.11, opplyst av brukeren. Fordelingen per uke er estimert: 6 385 i premiereuka 12.–15.11 og 5 000 i uke 47 (16.–22.11). Uke 48 = differanse (16 252 − 11 385) = 4 867. Tallene er ikke bekreftet av DFI.",
+      seere: { "2026-U46": 6385, "2026-U47": 5000, "2026-U48": 4867, "2026-U49": 6211 },
+      merknad: "11 385 besøkende totalt per 22.11 og 16 252 solgte billetter totalt per 29.11, opplyst av brukeren. Fordelingen per uke er estimert: 6 385 i premiereuka 12.–15.11 og 5 000 i uke 47 (16.–22.11). Uke 48 = differanse (16 252 − 11 385) = 4 867. Uke 49 = differanse (22 463 − 16 252) = 6 211; 22 463 totalt per 6.12, opplyst av brukeren 8.12. Tallene er ikke bekreftet av DFI.",
       kilde: "https://www.nfbio.dk/film/jagten-paa-julens-magi",
       trailer: { url: "https://www.youtube.com/watch?v=7Fhro1JmQjA", tekst: "YouTube" },
       anmeldelser: [
@@ -113,8 +113,8 @@ window.JNV_DATA = {
       tittel: "Auf der Suche nach der Weihnachtswerkstatt",
       premiere: "2026-11-26",
       distributor: "Capelight Pictures",
-      seere: { "2026-U48": 21407 },
-      merknad: "Tall fra insidekino.de (Top 20 Deutschland, helgen 26.–29.11): 19 527 besøk torsdag–søndag (nr. 10, 433 kinoer), 21 407 totalt per 29.11. Uke 48 = totalen, som også tar med 1 880 besøk før torsdag (trolig førpremierer). Ikke bekreftet av FFA ennå.",
+      seere: { "2026-U48": 21407, "2026-U49": 27959 },
+      merknad: "Tall fra insidekino.de (Top 20 Deutschland, helgen 26.–29.11): 19 527 besøk torsdag–søndag (nr. 10, 433 kinoer), 21 407 totalt per 29.11. Uke 48 = totalen, som også tar med 1 880 besøk før torsdag (trolig førpremierer). Uke 49 = differanse (49 366 − 21 407) = 27 959; 49 366 totalt per 6.12, opplyst av brukeren 8.12. Ikke bekreftet av FFA ennå.",
       kilde: "https://www.kino.de/film/julenissens-verksted--01KT65VK1F2M24J25WASA8M5WP",
       trailer: { url: "https://www.kino.de/film/julenissens-verksted--01KT65VK1F2M24J25WASA8M5WP", tekst: "Trailer hos kino.de" },
       anmeldelser: [
@@ -159,8 +159,8 @@ window.JNV_DATA = {
       tittel: "Auf der Suche nach der Weihnachtswerkstatt",
       premiere: "2026-11-12",
       distributor: "Praesens-Film",
-      seere: { "2026-U46": 1144, "2026-U47": 1227, "2026-U48": 475 },
-      merknad: "Tall fra ProCinema (oppført som «Santa's Workshop»), ukelista for KeyCities. ProCinema-uker går torsdag–onsdag: uke 46 her = 12.–18.11, uke 47 = 19.–25.11, uke 48 = 26.11.–2.12. Uke 47: 1 227 (nr. 26, 21 lerreter). Uke 48: 475 (nr. 41, 24 lerreter), 2 846 akkumulert i KeyCities. Uke 46 = differanse (2 371 − 1 227). Filmsiden hos ProCinema viser 3 526 besøk totalt for hele Sveits per 4.12; tallene her er lavere fordi ukelista bare gjelder KeyCities.",
+      seere: { "2026-U46": 1144, "2026-U47": 1227, "2026-U48": 475, "2026-U49": 1259 },
+      merknad: "Tall fra ProCinema (oppført som «Santa's Workshop»), ukelista for KeyCities. ProCinema-uker går torsdag–onsdag: uke 46 her = 12.–18.11, uke 47 = 19.–25.11, uke 48 = 26.11.–2.12. Uke 47: 1 227 (nr. 26, 21 lerreter). Uke 48: 475 (nr. 41, 24 lerreter), 2 846 akkumulert i KeyCities. Uke 46 = differanse (2 371 − 1 227). Filmsiden hos ProCinema viser 3 526 besøk totalt for hele Sveits per 4.12; Uke 46–48 gjelder bare KeyCities. Uke 49 = 4 105 totalt for hele Sveits per 6.12 (opplyst av brukeren 8.12) minus 2 846 (KeyCities t.o.m. uke 48) = 1 259; tallet tar derfor også med besøk utenfor KeyCities fra tidligere uker, slik at totalen stemmer med hele landet.",
       kilde: "https://procinema.ch/de/statistics/top50weekly/",
       trailer: { url: "https://www.youtube.com/watch?v=cbEs5yxAta4", tekst: "YouTube (tysk, KinoCheck)" },
       anmeldelser: [
@@ -180,6 +180,16 @@ window.JNV_DATA = {
         { kilde: "Totalfilm.cz", url: "https://www.totalfilm.cz/2026/11/santova-kouzelna-dilna-zve-na-vanocni-vypravu-za-tajemstvim-ztracene-rukavice/" },
         { kilde: "eDěčínsko", url: "https://edecinsko.cz/zpravy/co-se-chysta/91355-santova-kouzelna-dilna-filmove-vanocni-kouzlo-ma-ceskou-premieru-uz-zitra" }
       ]
+    },
+    {
+      kode: "AT", navn: "Østerrike",
+      tittel: "Auf der Suche nach der Weihnachtswerkstatt",
+      premiere: "2026-11-26",
+      distributor: "Ukjent",
+      seere: { "2026-U49": 9131 },
+      merknad: "9 131 besøk totalt per 6.12, opplyst av brukeren 8.12. Fordeling per uke er ikke kjent, så hele totalen er lagt i uke 49. Premieredato er antatt lik Tyskland (26.11), ikke bekreftet.",
+      kilde: "https://www.insidekino.de/",
+      anmeldelser: []
     }
   ]
 };
