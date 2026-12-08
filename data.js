@@ -146,9 +146,9 @@ window.JNV_DATA = {
       tittel: "Warsztat Świętego Mikołaja",
       premiere: "2026-12-04",
       distributor: "Vivarto",
-      seere: {},
-      merknad: "Ikke hatt premiere ennå.",
-      kilde: "https://www.vivarto.pl/warsztat-swietego-mikolaja",
+      seere: { "2026-U49": 8172 },
+      merknad: "Tall fra KinoMetrics (anslag, ikke offisielt billettsalg), dagstabell lest 8.12. Uke 49 = summen av 1.–6.12: 519 + 896 + 1 536 + 3 336 (fre 4.12, premiere) + 655 + 1 230 = 8 172. Premierehelgen 4.–6.12: 5 221. Mangler 30.11 og forhåndsvisninger fra 16.11 (KinoMetrics: «i kino siden 16.11»): de utgjør 1 588 eller 5 007, avhengig av om KinoMetrics-totalen på 16 763 per 8.12 tar med dagens 3 419. 7.12: 3 584.",
+      kilde: "https://kinometrics.pl/en/film/warsztat-swietego-mikolaja",
       trailer: { url: "https://www.youtube.com/watch?v=gjqPWUFwjKw", tekst: "YouTube (polsk)" },
       anmeldelser: [
         { kilde: "dlalejdis.pl", url: "https://dlalejdis.pl/artykuly/warsztat-swietego-mikolaja-to-idealny-prezent-na-mikolajkowy-weekend" }
