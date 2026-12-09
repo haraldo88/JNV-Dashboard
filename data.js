@@ -7,7 +7,7 @@
 
 window.JNV_DATA = {
   film: "Julenissens verksted",
-  oppdatert: "2026-12-08",
+  oppdatert: "2026-12-09",
 
   // Uker som vises i grafen (rekkefølge = x-aksen)
   uker: [
@@ -25,8 +25,8 @@ window.JNV_DATA = {
       tittel: "Julenissens verksted",
       premiere: "2026-11-06",
       distributor: "Nordisk Film Distribusjon",
-      seere: { "2026-U45": 59719, "2026-U46": 40941, "2026-U47": 38520, "2026-U48": 28342, "2026-U49": 34921 },
-      merknad: "Kilde fra 7.12: Filmweb Kinotoppen (helg). Filmweb gir «Totalt» akkumulert per søndag; ukas tall = differanse mot forrige søndag. Totalt per søndag: 8.11 59 719 (inkl. førpremierer), 15.11 100 660, 22.11 139 180, 29.11 167 522, 6.12 202 443 (rettet 8.12, tidligere 201 947). Helgetall: 56 503, 34 485, 30 073, 21 490, 26 811 (rettet 8.12). Uke 45–48 er regnet om fra kino.no-tall til Filmweb-tall 7.12 (små avvik, f.eks. 167 365 hos kino.no mot 167 522 hos Filmweb per 29.11).",
+      seere: { "2026-U45": 59719, "2026-U46": 40941, "2026-U47": 38520, "2026-U48": 28342, "2026-U49": 35313 },
+      merknad: "Kilde fra 7.12: Filmweb Kinotoppen (helg). Filmweb gir «Totalt» akkumulert per søndag; ukas tall = differanse mot forrige søndag. Totalt per søndag: 8.11 59 719 (inkl. førpremierer), 15.11 100 660, 22.11 139 180, 29.11 167 522, 6.12 202 835 (rettet 9.12, tidligere 202 443). Helgetall: 56 503, 34 485, 30 073, 21 490, 26 991 (rettet 9.12). Uke 45–48 er regnet om fra kino.no-tall til Filmweb-tall 7.12 (små avvik, f.eks. 167 365 hos kino.no mot 167 522 hos Filmweb per 29.11).",
       kilde: "https://www.filmweb.no/kinotoppen",
       trailer: { url: "https://www.nfkino.no/film/julenissens-verksted", tekst: "Trailer hos Nordisk Film Kino" },
       anmeldelser: [
@@ -113,8 +113,8 @@ window.JNV_DATA = {
       tittel: "Auf der Suche nach der Weihnachtswerkstatt",
       premiere: "2026-11-26",
       distributor: "Capelight Pictures",
-      seere: { "2026-U48": 21407, "2026-U49": 27959 },
-      merknad: "Tall fra insidekino.de (Top 20 Deutschland, helgen 26.–29.11): 19 527 besøk torsdag–søndag (nr. 10, 433 kinoer), 21 407 totalt per 29.11. Uke 48 = totalen, som også tar med 1 880 besøk før torsdag (trolig førpremierer). Uke 49 = differanse (49 366 − 21 407) = 27 959; 49 366 totalt per 6.12, opplyst av brukeren 8.12. Ikke bekreftet av FFA ennå.",
+      seere: { "2026-U48": 21407, "2026-U49": 28238 },
+      merknad: "Tall fra insidekino.de (Top 20 Deutschland, helgen 26.–29.11): 19 527 besøk torsdag–søndag (nr. 10, 433 kinoer), 21 407 totalt per 29.11. Uke 48 = totalen, som også tar med 1 880 besøk før torsdag (trolig førpremierer). Uke 49 = differanse (49 645 − 21 407) = 28 238; 49 645 totalt per 6.12 («Besucher bis Sonntag», insidekino.de Top 20 uke 49, rettet 9.12; tidligere 49 366 opplyst av brukeren). Helgen 3.–6.12: 23 953 (nr. 10, 490 kinoer). Ikke bekreftet av FFA ennå.",
       kilde: "https://www.kino.de/film/julenissens-verksted--01KT65VK1F2M24J25WASA8M5WP",
       trailer: { url: "https://www.kino.de/film/julenissens-verksted--01KT65VK1F2M24J25WASA8M5WP", tekst: "Trailer hos kino.de" },
       anmeldelser: [
