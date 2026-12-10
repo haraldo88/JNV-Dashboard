@@ -33,7 +33,8 @@ Statisk nettside (GitHub Pages) som viser kinobesøk for filmen «Julenissens ve
   «Besucher bis Sonntag» = akkumulert)
 - Slovakia: ufd.sk (aktuálny top 20)
 - Polen: kinometrics.pl/en/film/warsztat-swietego-mikolaja (KinoMetrics-anslag; dagstabell «Last 7 days»
-  og «Box Office Total»). Siden viser bare de siste 7 dagene, så les den minst én gang i uka. Ellers boxoffice.pl / Vivarto.
+  og «Box Office Total»). Siden viser bare de siste 7 dagene, så les den minst én gang i uka.
+  «Box Office Total» tar med dagens (ufullstendige) tall; dagstallet blir justert dagen etter. Ellers boxoffice.pl / Vivarto.
 - Sveits: procinema.ch/de/statistics/top50weekly/ (filmen heter «Santa's Workshop» der; filmside
   procinema.ch/de/statistics/filmdb/1024944.html). ProCinema-uker går torsdag–onsdag.
 - Tsjekkia: ufd.cz (TOP 20 ČR, månedsartikkel med XLS per uke, f.eks. ufd.cz/files/article/1580/top20-2026-48cz.xls).
