@@ -161,7 +161,8 @@ window.JNV_DATA = {
         { kilde: "ZEF (filmpedagogikk)", url: "https://zef.org.pl/warsztat-swietego-mikolaja-0" },
         { kilde: "dlalejdis.pl", url: "https://dlalejdis.pl/artykuly/warsztat-swietego-mikolaja-to-idealny-prezent-na-mikolajkowy-weekend" },
         { kilde: "Naszemiasto.pl", url: "https://wroclaw.naszemiasto.pl/czy-swiety-mikolaj-istnieje-pewna-dzielna-poszukiwaczka-przygod-postanawia-to-udowodnic-w-nowej-pelnej-humoru-animacji-dla-calej-rodziny/ar/c13p2-29580759" },
-        { kilde: "Filmowy Portal", url: "https://filmowyportal.pl/santas-workshop/" }
+        { kilde: "Filmowy Portal", url: "https://filmowyportal.pl/santas-workshop/" },
+        { kilde: "Prezent Marzeń (blogg)", url: "https://prezentmarzen.com/blog/warsztat-swietego-mikolaja-wielka-wyprawa-w-poszukiwaniu-swiatecznej-tajemnicy/" }
       ]
     },
     {
