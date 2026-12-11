@@ -7,7 +7,7 @@
 
 window.JNV_DATA = {
   film: "Julenissens verksted",
-  oppdatert: "2026-12-10",
+  oppdatert: "2026-12-11",
 
   // Uker som vises i grafen (rekkefølge = x-aksen)
   uker: [
@@ -42,7 +42,10 @@ window.JNV_DATA = {
         { kilde: "Moviezine (Kinotoppen)", url: "https://www.moviezine.no/nyheter/pensjonssuksessen-ma-se-seg-slatt-norsk-julefilm-overtar-kinotronen" },
         { kilde: "Rushprint", url: "https://rushprint.no/2026/11/tre-norske-filmer-overst-pa-kinotoppen-2/" },
         { kilde: "SMP (NTB)", url: "https://www.smp.no/kultur/n/wdEoxL/julenissens-verksted-satte-rekord-paa-kinodagen" },
-        { kilde: "Filmweb", url: "https://www.filmweb.no/filmnytt/sissel-kyrkjebo-qvisten-ny-julefilm" }
+        { kilde: "Filmweb", url: "https://www.filmweb.no/filmnytt/sissel-kyrkjebo-qvisten-ny-julefilm" },
+        { kilde: "Nettavisen (NTB)", url: "https://www.nettavisen.no/kjendis/sissel-kyrkjebo-i-ny-julefilm-bygget-pa-egner-historie/s/5-95-3102794" },
+        { kilde: "Dagens.no", url: "https://www.dagens.no/underholdning/tidenes-kinobrak-norsk-julefilm-knuste-alle-rekorder-pa-den-store-kinodagen" },
+        { kilde: "Film & Kino", url: "https://kino.no/rekordbesok-pa-den-store-kinodagen-norsk-familiefilm-skrev-kinohistorie/" }
       ]
     },
     {
@@ -72,6 +75,7 @@ window.JNV_DATA = {
       trailer: { url: "https://www.youtube.com/watch?v=X5Gf3rpxKhE", tekst: "YouTube (finsk)" },
       anmeldelser: [
         { kilde: "Filminurkka (YouTube)", url: "https://www.youtube.com/watch?v=jnvtEh05Ah4" },
+        { kilde: "Yle Svenska", url: "https://yle.fi/a/7-10108863" },
         { kilde: "Muropaketti", url: "https://muropaketti.com/elokuvat/elokuvauutiset/veri-lentaa-eika-rauhasta-ole-tietoakaan-syksyn-uusissa-jouluelokuvissa-joulupukki-on-vampyyri-ja-tappaa-pahiksia/" }
       ]
     },
@@ -138,7 +142,9 @@ window.JNV_DATA = {
         { kilde: "Instagram (2)", url: "https://www.instagram.com/p/DgIqpPJDe2V/" },
         { kilde: "familie.de (anmeldelse)", url: "https://www.familie.de/familienleben/auf-der-suche-nach-der-weihnachtswerkstatt-endlich-ein-weihnachtsfilm-mit-fsk-0-und-einem-persoenlichen-aufreger--01M8R751W44QNBX5TP2BRYKQHQ" },
         { kilde: "Vision Kino", url: "https://www.visionkino.de/filmtipps/auf-der-suche-nach-der-weihnachtswerkstatt/" },
-        { kilde: "Filmstarts", url: "https://www.filmstarts.de/nachrichten/1000229603.html" }
+        { kilde: "Filmstarts", url: "https://www.filmstarts.de/nachrichten/1000229603.html" },
+        { kilde: "Film-Rezensionen.de", url: "https://www.film-rezensionen.de/2026/11/auf-der-suche-nach-der-weihnachtswerkstatt" },
+        { kilde: "Comicschau", url: "https://www.comicschau.de/news/auf-der-suche-nach-der-weihnachtswerkstatt-filmkritik-review-719850/" }
       ]
     },
     {
@@ -151,7 +157,11 @@ window.JNV_DATA = {
       kilde: "https://kinometrics.pl/en/film/warsztat-swietego-mikolaja",
       trailer: { url: "https://www.youtube.com/watch?v=gjqPWUFwjKw", tekst: "YouTube (polsk)" },
       anmeldelser: [
-        { kilde: "dlalejdis.pl", url: "https://dlalejdis.pl/artykuly/warsztat-swietego-mikolaja-to-idealny-prezent-na-mikolajkowy-weekend" }
+        { kilde: "Popkulturowcy (anmeldelse)", url: "https://popkulturowcy.pl/2026/12/07/warsztat-swietego-mikolaja-recenzja-filmu-urocza-bajka-dla-najmlodszych/" },
+        { kilde: "ZEF (filmpedagogikk)", url: "https://zef.org.pl/warsztat-swietego-mikolaja-0" },
+        { kilde: "dlalejdis.pl", url: "https://dlalejdis.pl/artykuly/warsztat-swietego-mikolaja-to-idealny-prezent-na-mikolajkowy-weekend" },
+        { kilde: "Naszemiasto.pl", url: "https://wroclaw.naszemiasto.pl/czy-swiety-mikolaj-istnieje-pewna-dzielna-poszukiwaczka-przygod-postanawia-to-udowodnic-w-nowej-pelnej-humoru-animacji-dla-calej-rodziny/ar/c13p2-29580759" },
+        { kilde: "Filmowy Portal", url: "https://filmowyportal.pl/santas-workshop/" }
       ]
     },
     {
@@ -160,7 +170,7 @@ window.JNV_DATA = {
       premiere: "2026-11-12",
       distributor: "Praesens-Film",
       seere: { "2026-U46": 1144, "2026-U47": 1227, "2026-U48": 475, "2026-U49": 1259 },
-      merknad: "Tall fra ProCinema (oppført som «Santa's Workshop»), ukelista for KeyCities. ProCinema-uker går torsdag–onsdag: uke 46 her = 12.–18.11, uke 47 = 19.–25.11, uke 48 = 26.11.–2.12. Uke 47: 1 227 (nr. 26, 21 lerreter). Uke 48: 475 (nr. 41, 24 lerreter), 2 846 akkumulert i KeyCities. Uke 46 = differanse (2 371 − 1 227). Filmsiden hos ProCinema viser 3 526 besøk totalt for hele Sveits per 4.12; Uke 46–48 gjelder bare KeyCities. Uke 49 = 4 105 totalt for hele Sveits per 6.12 (opplyst av brukeren 8.12) minus 2 846 (KeyCities t.o.m. uke 48) = 1 259; tallet tar derfor også med besøk utenfor KeyCities fra tidligere uker, slik at totalen stemmer med hele landet.",
+      merknad: "Tall fra ProCinema (oppført som «Santa's Workshop»), ukelista for KeyCities. ProCinema-uker går torsdag–onsdag: uke 46 her = 12.–18.11, uke 47 = 19.–25.11, uke 48 = 26.11.–2.12. Uke 47: 1 227 (nr. 26, 21 lerreter). Uke 48: 475 (nr. 41, 24 lerreter), 2 846 akkumulert i KeyCities. Uke 46 = differanse (2 371 − 1 227). Filmsiden hos ProCinema viser 3 526 besøk totalt for hele Sveits per 4.12; Uke 46–48 gjelder bare KeyCities. Uke 49 = 4 105 totalt for hele Sveits per 6.12 (opplyst av brukeren 8.12) minus 2 846 (KeyCities t.o.m. uke 48) = 1 259; tallet tar derfor også med besøk utenfor KeyCities fra tidligere uker, slik at totalen stemmer med hele landet. ProCinema 11.12: KeyCities uke 49 (3.–9.12) 637 (nr. 28, 18 lerreter), 3 483 akkumulert i KeyCities; filmsiden viser 4 312 for hele Sveits (trolig per 9.12). Ikke lagt inn som egen uke, siden ProCinema-uka går torsdag–onsdag og krysser ISO-uke 49 og 50.",
       kilde: "https://procinema.ch/de/statistics/top50weekly/",
       trailer: { url: "https://www.youtube.com/watch?v=cbEs5yxAta4", tekst: "YouTube (tysk, KinoCheck)" },
       anmeldelser: [
@@ -178,18 +188,24 @@ window.JNV_DATA = {
       trailer: { url: "https://www.youtube.com/watch?v=5UTKlmEG4Q4", tekst: "YouTube (tsjekkisk, Forum Film)" },
       anmeldelser: [
         { kilde: "Totalfilm.cz", url: "https://www.totalfilm.cz/2026/11/santova-kouzelna-dilna-zve-na-vanocni-vypravu-za-tajemstvim-ztracene-rukavice/" },
-        { kilde: "eDěčínsko", url: "https://edecinsko.cz/zpravy/co-se-chysta/91355-santova-kouzelna-dilna-filmove-vanocni-kouzlo-ma-ceskou-premieru-uz-zitra" }
+        { kilde: "eDěčínsko", url: "https://edecinsko.cz/zpravy/co-se-chysta/91355-santova-kouzelna-dilna-filmove-vanocni-kouzlo-ma-ceskou-premieru-uz-zitra" },
+        { kilde: "Kultura21.cz", url: "https://kultura21.cz/film/83254-santa-otevira-svou-kouzelnou-dilnu-do-kin-miri-vanocni-podivana-pro-celou-rodinu/" },
+        { kilde: "vCentruPrahy.cz", url: "https://vcentruprahy.cz/santova-kouzelna-dilna-mari-rodinna-vyprava-do-kin/" },
+        { kilde: "FDB.cz", url: "https://www.fdb.cz/magazin/6196-ztraceny-dopis-a-tajemna-rukavice-santova-kouzelna-dilna-zve-na-vanocni-dobrodruzstvi" }
       ]
     },
     {
       kode: "AT", navn: "Østerrike",
       tittel: "Auf der Suche nach der Weihnachtswerkstatt",
       premiere: "2026-11-26",
-      distributor: "Ukjent",
+      distributor: "Polyfilm",
       seere: { "2026-U49": 9131 },
-      merknad: "9 131 besøk totalt per 6.12, opplyst av brukeren 8.12. Fordeling per uke er ikke kjent, så hele totalen er lagt i uke 49. Premieredato er antatt lik Tyskland (26.11), ikke bekreftet.",
+      merknad: "9 131 besøk totalt per 6.12, opplyst av brukeren 8.12. Fordeling per uke er ikke kjent, så hele totalen er lagt i uke 49. Premiere 26.11 og distributør Polyfilm er bekreftet av Polyfilm sin filmside.",
       kilde: "https://www.insidekino.de/",
-      anmeldelser: []
+      trailer: { url: "https://www.polyfilm.at/film/auf-der-suche-nach-der-weihnachtswerkstatt/", tekst: "Filmside hos Polyfilm" },
+      anmeldelser: [
+        { kilde: "Falter (kinoprogram)", url: "https://www.falter.at/kino/1096895/auf-der-suche-nach-der-weihnachtswerkstatt" }
+      ]
     },
     {
       kode: "LV", navn: "Latvia",
@@ -197,9 +213,11 @@ window.JNV_DATA = {
       premiere: "2026-12-04",
       distributor: "Ukjent",
       seere: {},
-      merknad: "I kino fra 4.12 ifølge Biļešu Serviss (visninger på KINO LORA i Sigulda 4.–6.12). Besøkstall ikke funnet ennå.",
+      merknad: "I kino fra 4.12 ifølge Biļešu Serviss (visninger på KINO LORA i Sigulda 4.–6.12). Distributørnyhet hos GPI Cinema og Forum Cinemas oppgir kinostart 27.11, så filmen kan ha gått fra da. Besøkstall ikke funnet ennå.",
       kilde: "https://www.bilesuserviss.lv/series/JZ747M32S6/ziemassvetku-vecisa-darbnica",
-      anmeldelser: []
+      anmeldelser: [
+        { kilde: "GPI Cinema (distributør)", url: "https://lv.gpicinema.com/ziemassvetku-vecisa-darbnica-kinoteatros/" }
+      ]
     },
     {
       kode: "LT", navn: "Litauen",
@@ -209,16 +227,18 @@ window.JNV_DATA = {
       seere: {},
       merknad: "Premiere 11.12 (Apollo Kinas). Dubbet til litauisk. Distributør ifølge Lietuvos kino centras sitt filmregister.",
       kilde: "https://www.lkc.lt/filmu-registro-irasas/kaledu-senelio-dirbtuves-4889",
+      trailer: { url: "https://www.youtube.com/watch?v=VvTqpu7Zx4s", tekst: "YouTube (litauisk)" },
       anmeldelser: []
     },
     {
       kode: "EE", navn: "Estland",
       tittel: "Jõuluvana töökoda",
       premiere: "2026-12-11",
-      distributor: "Ukjent",
+      distributor: "Sola Media (ifølge Apollo Kino)",
       seere: {},
       merknad: "Premiere 11.12 ifølge Apollo Kino, Cinamon og GPI Cinema. Dubbet til estisk. Noen visninger hos Apollo i Tallinn allerede 5.12 (trolig spesialvisninger).",
       kilde: "https://www.apollokino.ee/movies",
+      trailer: { url: "https://www.youtube.com/shorts/-MJuREYpQCk", tekst: "YouTube Shorts (estisk)" },
       anmeldelser: []
     },
     {
@@ -229,7 +249,11 @@ window.JNV_DATA = {
       seere: {},
       merknad: "Premiere 17.12 (dubbet versjon, Victoria Cinema). Oppført hos Odeon Hellas, Cine Orfeas (fra 24.12), Rex i Agios Nikolaos på Kreta (26.–30.12, ticketBOX.gr) og Cine Center Kalamata. Opplyst av brukeren 8.12.",
       kilde: "https://www.ticketbox.gr/",
-      anmeldelser: []
+      trailer: { url: "https://www.youtube.com/watch?v=y8_nRAL7S54", tekst: "YouTube (gresk dubbet)" },
+      anmeldelser: [
+        { kilde: "Flix.gr", url: "https://flix.gr/cinema/santas-workshop-review.html" },
+        { kilde: "Ladylike.gr (annonsørinnhold)", url: "https://www.ladylike.gr/publi/to-ergastiri-tou-agiou-vasili-apo-tis-17-dekemvriou-stous-kinimatografous/" }
+      ]
     }
   ]
 };

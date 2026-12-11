@@ -41,7 +41,7 @@ Statisk nettside (GitHub Pages) som viser kinobesøk for filmen «Julenissens ve
   Kolonnen «Min. týden diváci» = hele forrige uke (tor–ons), «Víkend diváci» = siste helg. Uker starter torsdag.
 - Latvia, Litauen, Estland, Hellas: ingen fast kilde for besøkstall ennå. For Litauen er Lietuvos kino centras (lkc.lt)
   et naturlig sted å lete; ellers be brukeren om tall.
-- Østerrike: ingen fast kilde ennå (tall opplyst av brukeren). Premiere og distributør er ikke bekreftet.
+- Østerrike: ingen fast kilde ennå (tall opplyst av brukeren). Distributør Polyfilm, premiere 26.11.
 
 ## Etter endring
 Åpne `index.html` i nettleseren og sjekk at tallene stemmer. Commit med en kort melding,
@@ -54,7 +54,7 @@ f.eks. «Oppdatert tall uke 47», og push til GitHub.
   SE *Jakten på jultomtens verkstad* 13.11 · FI *Joulupukin salainen paja* 13.11 ·
   DE *Auf der Suche nach der Weihnachtswerkstatt* 26.11 ·
   CH *Auf der Suche nach der Weihnachtswerkstatt* 12.11 · CZ *Santova kouzelná dílna* 5.11 ·
-  AT *Auf der Suche nach der Weihnachtswerkstatt* (antatt 26.11) · PL *Warsztat Świętego Mikołaja* 4.12 ·
+  AT *Auf der Suche nach der Weihnachtswerkstatt* 26.11 · PL *Warsztat Świętego Mikołaja* 4.12 ·
   LV *Ziemassvētku vecīša darbnīca* 4.12 · LT *Kalėdų Senelio dirbtuvės* 11.12 · EE *Jõuluvana töökoda* 11.12 ·
   GR *Το Εργαστήρι του Άγιου Βασίλη* 17.12.
 - dfi.dk, filminstitutet.se og Bioguiden-PDF-ene blokkerer automatisk henting – be brukeren om
