@@ -7,7 +7,7 @@
 
 window.JNV_DATA = {
   film: "Julenissens verksted",
-  oppdatert: "2026-12-11",
+  oppdatert: "2026-12-13",
 
   // Uker som vises i grafen (rekkefølge = x-aksen)
   uker: [
@@ -15,7 +15,8 @@ window.JNV_DATA = {
     { id: "2026-U46", navn: "Uke 46", periode: "9.–15. nov" },
     { id: "2026-U47", navn: "Uke 47", periode: "16.–22. nov" },
     { id: "2026-U48", navn: "Uke 48", periode: "23.–29. nov" },
-    { id: "2026-U49", navn: "Uke 49", periode: "30. nov–6. des" }
+    { id: "2026-U49", navn: "Uke 49", periode: "30. nov–6. des" },
+    { id: "2026-U50", navn: "Uke 50", periode: "7.–13. des" }
   ],
 
   // Fast rekkefølge = fast farge per land. Ikke endre rekkefølgen.
@@ -25,8 +26,8 @@ window.JNV_DATA = {
       tittel: "Julenissens verksted",
       premiere: "2026-11-06",
       distributor: "Nordisk Film Distribusjon",
-      seere: { "2026-U45": 59719, "2026-U46": 40941, "2026-U47": 38520, "2026-U48": 28342, "2026-U49": 35313 },
-      merknad: "Kilde fra 7.12: Filmweb Kinotoppen (helg). Filmweb gir «Totalt» akkumulert per søndag; ukas tall = differanse mot forrige søndag. Totalt per søndag: 8.11 59 719 (inkl. førpremierer), 15.11 100 660, 22.11 139 180, 29.11 167 522, 6.12 202 835 (rettet 9.12, tidligere 202 443). Helgetall: 56 503, 34 485, 30 073, 21 490, 26 991 (rettet 9.12). Uke 45–48 er regnet om fra kino.no-tall til Filmweb-tall 7.12 (små avvik, f.eks. 167 365 hos kino.no mot 167 522 hos Filmweb per 29.11).",
+      seere: { "2026-U45": 59719, "2026-U46": 40941, "2026-U47": 38520, "2026-U48": 28342, "2026-U49": 35313, "2026-U50": 22405 },
+      merknad: "Uke 50 (13.12) = differanse (225 240 − 202 835) = 22 405; 225 240 totalt per 13.12 fra Filmweb (helgen 11.–13.12: 13 587; Filmweb oppgir nå 202 834 per 6.12, 1 avvik mot tallet under). Kilde fra 7.12:Filmweb Kinotoppen (helg). Filmweb gir «Totalt» akkumulert per søndag; ukas tall = differanse mot forrige søndag. Totalt per søndag: 8.11 59 719 (inkl. førpremierer), 15.11 100 660, 22.11 139 180, 29.11 167 522, 6.12 202 835 (rettet 9.12, tidligere 202 443). Helgetall: 56 503, 34 485, 30 073, 21 490, 26 991 (rettet 9.12). Uke 45–48 er regnet om fra kino.no-tall til Filmweb-tall 7.12 (små avvik, f.eks. 167 365 hos kino.no mot 167 522 hos Filmweb per 29.11).",
       kilde: "https://www.filmweb.no/kinotoppen",
       trailer: { url: "https://www.nfkino.no/film/julenissens-verksted", tekst: "Trailer hos Nordisk Film Kino" },
       anmeldelser: [
@@ -152,8 +153,8 @@ window.JNV_DATA = {
       tittel: "Warsztat Świętego Mikołaja",
       premiere: "2026-12-04",
       distributor: "Vivarto",
-      seere: { "2026-U48": 1588, "2026-U49": 8172 },
-      merknad: "Tall fra KinoMetrics (anslag, ikke offisielt billettsalg). Uke 49 = summen av dagstallene 1.–6.12: 519 + 896 + 1 536 + 3 336 (fre 4.12, premiere) + 655 + 1 230 = 8 172. Premierehelgen 4.–6.12: 5 221. Uke 48 = forhåndsvisninger fra 16.11 til og med 30.11 (1 588), lagt i én uke fordi KinoMetrics ikke viser dagstall så langt tilbake. 30.11 hører egentlig til uke 49. Regnet ut 10.12: totalt 18 694 per 9.12 (inkl. 9.12) − 1 678 (9.12) − 3 672 (8.12) − 3 584 (7.12) = 9 760 per 6.12, minus 8 172 = 1 588. Totalen per 6.12 stemmer dermed med KinoMetrics.",
+      seere: { "2026-U48": 1588, "2026-U49": 8172, "2026-U50": 12831 },
+      merknad: "Tall fra KinoMetrics (anslag, ikke offisielt billettsalg). Uke 50 er delvis: summen av dagstallene 7.–12.12 (3 584 + 3 672 + 1 678 + 1 720 + 1 414 + 763 = 12 831); 13.12 mangler ennå. Totalt 22 591 per 13.12 (KinoMetrics-anslag).Uke 49 = summen av dagstallene 1.–6.12: 519 + 896 + 1 536 + 3 336 (fre 4.12, premiere) + 655 + 1 230 = 8 172. Premierehelgen 4.–6.12: 5 221. Uke 48 = forhåndsvisninger fra 16.11 til og med 30.11 (1 588), lagt i én uke fordi KinoMetrics ikke viser dagstall så langt tilbake. 30.11 hører egentlig til uke 49. Regnet ut 10.12: totalt 18 694 per 9.12 (inkl. 9.12) − 1 678 (9.12) − 3 672 (8.12) − 3 584 (7.12) = 9 760 per 6.12, minus 8 172 = 1 588. Totalen per 6.12 stemmer dermed med KinoMetrics.",
       kilde: "https://kinometrics.pl/en/film/warsztat-swietego-mikolaja",
       trailer: { url: "https://www.youtube.com/watch?v=gjqPWUFwjKw", tekst: "YouTube (polsk)" },
       anmeldelser: [
