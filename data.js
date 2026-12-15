@@ -226,8 +226,8 @@ window.JNV_DATA = {
       tittel: "Kalėdų Senelio dirbtuvės",
       premiere: "2026-12-11",
       distributor: "UAB «Garsų pasaulio įrašai»",
-      seere: {},
-      merknad: "Premiere 11.12 (Apollo Kinas). Dubbet til litauisk. Distributør ifølge Lietuvos kino centras sitt filmregister.",
+      seere: { "2026-U50": 5246 },
+      merknad: "Premiere 11.12 (Apollo Kinas). Dubbet til litauisk. Distributør ifølge Lietuvos kino centras sitt filmregister. Uke 50 = premierehelgen 11.–13.12: 5 246 besøk totalt per 13.12, opplyst av brukeren 15.12.",
       kilde: "https://www.lkc.lt/filmu-registro-irasas/kaledu-senelio-dirbtuves-4889",
       trailer: { url: "https://www.youtube.com/watch?v=VvTqpu7Zx4s", tekst: "YouTube (litauisk)" },
       anmeldelser: []
