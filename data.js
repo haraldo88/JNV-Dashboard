@@ -118,8 +118,8 @@ window.JNV_DATA = {
       tittel: "Auf der Suche nach der Weihnachtswerkstatt",
       premiere: "2026-11-26",
       distributor: "Capelight Pictures",
-      seere: { "2026-U48": 21407, "2026-U49": 28238 },
-      merknad: "Tall fra insidekino.de (Top 20 Deutschland, helgen 26.–29.11): 19 527 besøk torsdag–søndag (nr. 10, 433 kinoer), 21 407 totalt per 29.11. Uke 48 = totalen, som også tar med 1 880 besøk før torsdag (trolig førpremierer). Uke 49 = differanse (49 645 − 21 407) = 28 238; 49 645 totalt per 6.12 («Besucher bis Sonntag», insidekino.de Top 20 uke 49, rettet 9.12; tidligere 49 366 opplyst av brukeren). Helgen 3.–6.12: 23 953 (nr. 10, 490 kinoer). Ikke bekreftet av FFA ennå.",
+      seere: { "2026-U48": 21407, "2026-U49": 28238, "2026-U50": 42223 },
+      merknad: "Tall fra insidekino.de (Top 20 Deutschland, helgen 26.–29.11): 19 527 besøk torsdag–søndag (nr. 10, 433 kinoer), 21 407 totalt per 29.11. Uke 48 = totalen, som også tar med 1 880 besøk før torsdag (trolig førpremierer). Uke 49 = differanse (49 645 − 21 407) = 28 238; 49 645 totalt per 6.12 («Besucher bis Sonntag», insidekino.de Top 20 uke 49, rettet 9.12; tidligere 49 366 opplyst av brukeren). Helgen 3.–6.12: 23 953 (nr. 10, 490 kinoer). Ikke bekreftet av FFA ennå. Uke 50 = differanse (91 868 − 49 645) = 42 223; 91 868 totalt per 13.12, opplyst av brukeren 15.12.",
       kilde: "https://www.kino.de/film/julenissens-verksted--01KT65VK1F2M24J25WASA8M5WP",
       trailer: { url: "https://www.kino.de/film/julenissens-verksted--01KT65VK1F2M24J25WASA8M5WP", tekst: "Trailer hos kino.de" },
       anmeldelser: [
@@ -171,8 +171,8 @@ window.JNV_DATA = {
       tittel: "Auf der Suche nach der Weihnachtswerkstatt",
       premiere: "2026-11-12",
       distributor: "Praesens-Film",
-      seere: { "2026-U46": 1144, "2026-U47": 1227, "2026-U48": 475, "2026-U49": 1259 },
-      merknad: "Tall fra ProCinema (oppført som «Santa's Workshop»), ukelista for KeyCities. ProCinema-uker går torsdag–onsdag: uke 46 her = 12.–18.11, uke 47 = 19.–25.11, uke 48 = 26.11.–2.12. Uke 47: 1 227 (nr. 26, 21 lerreter). Uke 48: 475 (nr. 41, 24 lerreter), 2 846 akkumulert i KeyCities. Uke 46 = differanse (2 371 − 1 227). Filmsiden hos ProCinema viser 3 526 besøk totalt for hele Sveits per 4.12; Uke 46–48 gjelder bare KeyCities. Uke 49 = 4 105 totalt for hele Sveits per 6.12 (opplyst av brukeren 8.12) minus 2 846 (KeyCities t.o.m. uke 48) = 1 259; tallet tar derfor også med besøk utenfor KeyCities fra tidligere uker, slik at totalen stemmer med hele landet. ProCinema 11.12: KeyCities uke 49 (3.–9.12) 637 (nr. 28, 18 lerreter), 3 483 akkumulert i KeyCities; filmsiden viser 4 312 for hele Sveits (trolig per 9.12). Ikke lagt inn som egen uke, siden ProCinema-uka går torsdag–onsdag og krysser ISO-uke 49 og 50.",
+      seere: { "2026-U46": 1144, "2026-U47": 1227, "2026-U48": 475, "2026-U49": 1259, "2026-U50": 1099 },
+      merknad: "Tall fra ProCinema (oppført som «Santa's Workshop»), ukelista for KeyCities. ProCinema-uker går torsdag–onsdag: uke 46 her = 12.–18.11, uke 47 = 19.–25.11, uke 48 = 26.11.–2.12. Uke 47: 1 227 (nr. 26, 21 lerreter). Uke 48: 475 (nr. 41, 24 lerreter), 2 846 akkumulert i KeyCities. Uke 46 = differanse (2 371 − 1 227). Filmsiden hos ProCinema viser 3 526 besøk totalt for hele Sveits per 4.12; Uke 46–48 gjelder bare KeyCities. Uke 49 = 4 105 totalt for hele Sveits per 6.12 (opplyst av brukeren 8.12) minus 2 846 (KeyCities t.o.m. uke 48) = 1 259; tallet tar derfor også med besøk utenfor KeyCities fra tidligere uker, slik at totalen stemmer med hele landet. ProCinema 11.12: KeyCities uke 49 (3.–9.12) 637 (nr. 28, 18 lerreter), 3 483 akkumulert i KeyCities; filmsiden viser 4 312 for hele Sveits (trolig per 9.12). Ikke lagt inn som egen uke, siden ProCinema-uka går torsdag–onsdag og krysser ISO-uke 49 og 50. Uke 50 = differanse (5 204 − 4 105) = 1 099; 5 204 totalt for hele Sveits per 13.12, opplyst av brukeren 15.12.",
       kilde: "https://procinema.ch/de/statistics/top50weekly/",
       trailer: { url: "https://www.youtube.com/watch?v=cbEs5yxAta4", tekst: "YouTube (tysk, KinoCheck)" },
       anmeldelser: [
@@ -201,8 +201,8 @@ window.JNV_DATA = {
       tittel: "Auf der Suche nach der Weihnachtswerkstatt",
       premiere: "2026-11-26",
       distributor: "Polyfilm",
-      seere: { "2026-U49": 9131 },
-      merknad: "9 131 besøk totalt per 6.12, opplyst av brukeren 8.12. Fordeling per uke er ikke kjent, så hele totalen er lagt i uke 49. Premiere 26.11 og distributør Polyfilm er bekreftet av Polyfilm sin filmside.",
+      seere: { "2026-U49": 9131, "2026-U50": 9686 },
+      merknad: "9 131 besøk totalt per 6.12, opplyst av brukeren 8.12. Fordeling per uke er ikke kjent, så hele totalen er lagt i uke 49. Premiere 26.11 og distributør Polyfilm er bekreftet av Polyfilm sin filmside. Uke 50 = differanse (18 817 − 9 131) = 9 686; 18 817 totalt per 13.12, opplyst av brukeren 15.12.",
       kilde: "https://www.insidekino.de/",
       trailer: { url: "https://www.polyfilm.at/film/auf-der-suche-nach-der-weihnachtswerkstatt/", tekst: "Filmside hos Polyfilm" },
       anmeldelser: [
@@ -214,8 +214,8 @@ window.JNV_DATA = {
       tittel: "Ziemassvētku vecīša darbnīca",
       premiere: "2026-12-04",
       distributor: "Ukjent",
-      seere: {},
-      merknad: "I kino fra 4.12 ifølge Biļešu Serviss (visninger på KINO LORA i Sigulda 4.–6.12). Distributørnyhet hos GPI Cinema og Forum Cinemas oppgir kinostart 27.11, så filmen kan ha gått fra da. Besøkstall ikke funnet ennå.",
+      seere: { "2026-U50": 3620 },
+      merknad: "I kino fra 4.12 ifølge Biļešu Serviss (visninger på KINO LORA i Sigulda 4.–6.12). Distributørnyhet hos GPI Cinema og Forum Cinemas oppgir kinostart 27.11, så filmen kan ha gått fra da. 3 620 besøk totalt per 13.12, opplyst av brukeren 15.12. Fordeling per uke er ikke kjent, så hele totalen er lagt i uke 50.",
       kilde: "https://www.bilesuserviss.lv/series/JZ747M32S6/ziemassvetku-vecisa-darbnica",
       anmeldelser: [
         { kilde: "GPI Cinema (distributør)", url: "https://lv.gpicinema.com/ziemassvetku-vecisa-darbnica-kinoteatros/" }
@@ -237,8 +237,8 @@ window.JNV_DATA = {
       tittel: "Jõuluvana töökoda",
       premiere: "2026-12-11",
       distributor: "Sola Media (ifølge Apollo Kino)",
-      seere: {},
-      merknad: "Premiere 11.12 ifølge Apollo Kino, Cinamon og GPI Cinema. Dubbet til estisk. Noen visninger hos Apollo i Tallinn allerede 5.12 (trolig spesialvisninger).",
+      seere: { "2026-U50": 3212 },
+      merknad: "Premiere 11.12 ifølge Apollo Kino, Cinamon og GPI Cinema. Dubbet til estisk. Noen visninger hos Apollo i Tallinn allerede 5.12 (trolig spesialvisninger). Uke 50 = premierehelgen 11.–13.12: 3 212 besøk totalt per 13.12, opplyst av brukeren 15.12.",
       kilde: "https://www.apollokino.ee/movies",
       trailer: { url: "https://www.youtube.com/shorts/-MJuREYpQCk", tekst: "YouTube Shorts (estisk)" },
       anmeldelser: []
