@@ -7,7 +7,7 @@
 
 window.JNV_DATA = {
   film: "Julenissens verksted",
-  oppdatert: "2026-12-14",
+  oppdatert: "2026-12-15",
 
   // Uker som vises i grafen (rekkefølge = x-aksen)
   uker: [
@@ -26,8 +26,8 @@ window.JNV_DATA = {
       tittel: "Julenissens verksted",
       premiere: "2026-11-06",
       distributor: "Nordisk Film Distribusjon",
-      seere: { "2026-U45": 59719, "2026-U46": 40941, "2026-U47": 38520, "2026-U48": 28342, "2026-U49": 35313, "2026-U50": 31949 },
-      merknad: "Uke 50 (13.12) = differanse (234 784 − 202 835) = 31 949; 234 784 totalt per 13.12 fra Filmweb (helgen 11.–13.12: 23 131; rettet 14.12, tidligere 225 240 totalt og 13 587 i helgen). Kilde fra 7.12:Filmweb Kinotoppen (helg). Filmweb gir «Totalt» akkumulert per søndag; ukas tall = differanse mot forrige søndag. Totalt per søndag: 8.11 59 719 (inkl. førpremierer), 15.11 100 660, 22.11 139 180, 29.11 167 522, 6.12 202 835 (rettet 9.12, tidligere 202 443). Helgetall: 56 503, 34 485, 30 073, 21 490, 26 991 (rettet 9.12). Uke 45–48 er regnet om fra kino.no-tall til Filmweb-tall 7.12 (små avvik, f.eks. 167 365 hos kino.no mot 167 522 hos Filmweb per 29.11).",
+      seere: { "2026-U45": 59719, "2026-U46": 40941, "2026-U47": 38520, "2026-U48": 28342, "2026-U49": 35313, "2026-U50": 32919 },
+      merknad: "Uke 50 (13.12) = differanse (235 754 − 202 835) = 32 919; 235 754 totalt per 13.12 fra Filmweb (helgen 11.–13.12: 23 925; rettet 15.12, tidligere 234 784 totalt og 23 131 i helgen, og før det 225 240 totalt og 13 587 i helgen). Filmweb viser nå 203 010 totalt per 6.12 (mot 202 835 under), så uke 50 kan i praksis være ca. 175 lavere. Kilde fra 7.12:Filmweb Kinotoppen (helg). Filmweb gir «Totalt» akkumulert per søndag; ukas tall = differanse mot forrige søndag. Totalt per søndag: 8.11 59 719 (inkl. førpremierer), 15.11 100 660, 22.11 139 180, 29.11 167 522, 6.12 202 835 (rettet 9.12, tidligere 202 443). Helgetall: 56 503, 34 485, 30 073, 21 490, 26 991 (rettet 9.12). Uke 45–48 er regnet om fra kino.no-tall til Filmweb-tall 7.12 (små avvik, f.eks. 167 365 hos kino.no mot 167 522 hos Filmweb per 29.11).",
       kilde: "https://www.filmweb.no/kinotoppen",
       trailer: { url: "https://www.nfkino.no/film/julenissens-verksted", tekst: "Trailer hos Nordisk Film Kino" },
       anmeldelser: [
