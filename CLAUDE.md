@@ -31,7 +31,9 @@ Statisk nettside (GitHub Pages) som viser kinobesøk for filmen «Julenissens ve
 - Finland: ses.fi (Top 20 / katsojaluvut), filmikamari.fi
 - Tyskland: FFA (ffa.de), insidekino.de (helgetopp, f.eks. insidekino.de/DTop10/26/DTop2026NOV26.htm –
   «Besucher bis Sonntag» = akkumulert)
-- Slovakia: ufd.sk (aktuálny top 20)
+- Slovakia: ufd.sk (aktuálny top 20). PDF-ene (f.eks. ufd.sk/wp/wp-content/uploads/2026/12/vikend-10.12.2026.pdf) har
+  ikke tekstlag for WebFetch, men kan leses ved å laste dem ned og åpne fila med Read-verktøyet (det viser PDF-sider).
+  Ufd.sk blokkerer curl. Tsjekkisk XLS kan leses med Python + xlrd (installer i en venv).
 - Polen: kinometrics.pl/en/film/warsztat-swietego-mikolaja (KinoMetrics-anslag; dagstabell «Last 7 days»
   og «Box Office Total»). Siden viser bare de siste 7 dagene, så les den minst én gang i uka.
   «Box Office Total» tar med dagens (ufullstendige) tall; dagstallet blir justert dagen etter. Ellers boxoffice.pl / Vivarto.
