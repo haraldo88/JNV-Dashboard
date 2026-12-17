@@ -7,7 +7,7 @@
 
 window.JNV_DATA = {
   film: "Julenissens verksted",
-  oppdatert: "2026-12-16",
+  oppdatert: "2026-12-17",
 
   // Uker som vises i grafen (rekkefølge = x-aksen)
   uker: [
@@ -26,8 +26,8 @@ window.JNV_DATA = {
       tittel: "Julenissens verksted",
       premiere: "2026-11-06",
       distributor: "Nordisk Film Distribusjon",
-      seere: { "2026-U45": 59719, "2026-U46": 40941, "2026-U47": 38520, "2026-U48": 28342, "2026-U49": 35313, "2026-U50": 32936 },
-      merknad: "Uke 50 (13.12) = totalt minus summen av tidligere uker (235 771 − 202 835) = 32 936; 235 771 totalt per 13.12 fra Filmweb (helgen 11.–13.12: 23 942; rettet 16.12, tidligere 235 754 totalt og 23 925 i helgen, og før det 234 784 totalt og 23 131 i helgen). Filmweb viser nå 203 010 totalt per 6.12 (mot 202 835 under), så uke 50 kan i praksis være ca. 175 lavere. Kilde fra 7.12:Filmweb Kinotoppen (helg). Filmweb gir «Totalt» akkumulert per søndag; ukas tall = differanse mot forrige søndag. Totalt per søndag: 8.11 59 719 (inkl. førpremierer), 15.11 100 660, 22.11 139 180, 29.11 167 522, 6.12 202 835 (rettet 9.12, tidligere 202 443). Helgetall: 56 503, 34 485, 30 073, 21 490, 26 991 (rettet 9.12). Uke 45–48 er regnet om fra kino.no-tall til Filmweb-tall 7.12 (små avvik, f.eks. 167 365 hos kino.no mot 167 522 hos Filmweb per 29.11).",
+      seere: { "2026-U45": 59719, "2026-U46": 40941, "2026-U47": 38520, "2026-U48": 28342, "2026-U49": 35488, "2026-U50": 32761 },
+      merknad: "Kilde: Filmweb Kinotoppen (helg). Filmweb gir «Totalt» akkumulert per søndag; ukas tall = differanse mot forrige søndag. Totalt per søndag: 8.11 59 719 (inkl. førpremierer), 15.11 100 660, 22.11 139 180, 29.11 167 522, 6.12 203 010, 13.12 235 771. Helgetall: 56 503, 34 485, 30 073, 21 490, 26 991, 23 942. Rettet 17.12: Filmweb har justert totalen per 6.12 til 203 010 (tidligere 202 835), så uke 49 er 35 488 (før 35 313) og uke 50 er 32 761 (før 32 936). Uke 45–48 er regnet om fra kino.no-tall til Filmweb-tall 7.12 (små avvik, f.eks. 167 365 hos kino.no mot 167 522 hos Filmweb per 29.11).",
       kilde: "https://www.filmweb.no/kinotoppen",
       trailer: { url: "https://www.nfkino.no/film/julenissens-verksted", tekst: "Trailer hos Nordisk Film Kino" },
       anmeldelser: [
@@ -172,7 +172,7 @@ window.JNV_DATA = {
       premiere: "2026-11-12",
       distributor: "Praesens-Film",
       seere: { "2026-U46": 1144, "2026-U47": 1227, "2026-U48": 475, "2026-U49": 1259, "2026-U50": 1099 },
-      merknad: "Tall fra ProCinema (oppført som «Santa's Workshop»), ukelista for KeyCities. ProCinema-uker går torsdag–onsdag: uke 46 her = 12.–18.11, uke 47 = 19.–25.11, uke 48 = 26.11.–2.12. Uke 47: 1 227 (nr. 26, 21 lerreter). Uke 48: 475 (nr. 41, 24 lerreter), 2 846 akkumulert i KeyCities. Uke 46 = differanse (2 371 − 1 227). Filmsiden hos ProCinema viser 3 526 besøk totalt for hele Sveits per 4.12; Uke 46–48 gjelder bare KeyCities. Uke 49 = 4 105 totalt for hele Sveits per 6.12 (opplyst av brukeren 8.12) minus 2 846 (KeyCities t.o.m. uke 48) = 1 259; tallet tar derfor også med besøk utenfor KeyCities fra tidligere uker, slik at totalen stemmer med hele landet. ProCinema 11.12: KeyCities uke 49 (3.–9.12) 637 (nr. 28, 18 lerreter), 3 483 akkumulert i KeyCities; filmsiden viser 4 312 for hele Sveits (trolig per 9.12). Ikke lagt inn som egen uke, siden ProCinema-uka går torsdag–onsdag og krysser ISO-uke 49 og 50. Uke 50 = differanse (5 204 − 4 105) = 1 099; 5 204 totalt for hele Sveits per 13.12, opplyst av brukeren 15.12.",
+      merknad: "Tall fra ProCinema (oppført som «Santa's Workshop»), ukelista for KeyCities. ProCinema-uker går torsdag–onsdag: uke 46 her = 12.–18.11, uke 47 = 19.–25.11, uke 48 = 26.11.–2.12. Uke 47: 1 227 (nr. 26, 21 lerreter). Uke 48: 475 (nr. 41, 24 lerreter), 2 846 akkumulert i KeyCities. Uke 46 = differanse (2 371 − 1 227). Filmsiden hos ProCinema viser 3 526 besøk totalt for hele Sveits per 4.12; Uke 46–48 gjelder bare KeyCities. Uke 49 = 4 105 totalt for hele Sveits per 6.12 (opplyst av brukeren 8.12) minus 2 846 (KeyCities t.o.m. uke 48) = 1 259; tallet tar derfor også med besøk utenfor KeyCities fra tidligere uker, slik at totalen stemmer med hele landet. ProCinema 11.12: KeyCities uke 49 (3.–9.12) 637 (nr. 28, 18 lerreter), 3 483 akkumulert i KeyCities; filmsiden viser 4 312 for hele Sveits (trolig per 9.12). Ikke lagt inn som egen uke, siden ProCinema-uka går torsdag–onsdag og krysser ISO-uke 49 og 50. Uke 50 = differanse (5 204 − 4 105) = 1 099; 5 204 totalt for hele Sveits per 13.12, opplyst av brukeren 15.12. ProCinema 17.12: KeyCities uke 50 (10.–16.12) 809 (nr. 29, 26 lerreter), 4 292 akkumulert i KeyCities; filmsiden viser 5 335 for hele Sveits (trolig per 16.12).",
       kilde: "https://procinema.ch/de/statistics/top50weekly/",
       trailer: { url: "https://www.youtube.com/watch?v=cbEs5yxAta4", tekst: "YouTube (tysk, KinoCheck)" },
       anmeldelser: [
