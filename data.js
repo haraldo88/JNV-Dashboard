@@ -7,7 +7,7 @@
 
 window.JNV_DATA = {
   film: "Julenissens verksted",
-  oppdatert: "2026-12-17",
+  oppdatert: "2026-12-18",
 
   // Uker som vises i grafen (rekkefølge = x-aksen)
   uker: [
@@ -26,8 +26,8 @@ window.JNV_DATA = {
       tittel: "Julenissens verksted",
       premiere: "2026-11-06",
       distributor: "Nordisk Film Distribusjon",
-      seere: { "2026-U45": 59719, "2026-U46": 40941, "2026-U47": 38520, "2026-U48": 28342, "2026-U49": 35488, "2026-U50": 32761 },
-      merknad: "Kilde: Filmweb Kinotoppen (helg). Filmweb gir «Totalt» akkumulert per søndag; ukas tall = differanse mot forrige søndag. Totalt per søndag: 8.11 59 719 (inkl. førpremierer), 15.11 100 660, 22.11 139 180, 29.11 167 522, 6.12 203 010, 13.12 235 771. Helgetall: 56 503, 34 485, 30 073, 21 490, 26 991, 23 942. Rettet 17.12: Filmweb har justert totalen per 6.12 til 203 010 (tidligere 202 835), så uke 49 er 35 488 (før 35 313) og uke 50 er 32 761 (før 32 936). Uke 45–48 er regnet om fra kino.no-tall til Filmweb-tall 7.12 (små avvik, f.eks. 167 365 hos kino.no mot 167 522 hos Filmweb per 29.11).",
+      seere: { "2026-U45": 59719, "2026-U46": 40941, "2026-U47": 38520, "2026-U48": 28342, "2026-U49": 35488, "2026-U50": 32759 },
+      merknad: "Kilde: Filmweb Kinotoppen (helg). Filmweb gir «Totalt» akkumulert per søndag; ukas tall = differanse mot forrige søndag. Totalt per søndag: 8.11 59 719 (inkl. førpremierer), 15.11 100 660, 22.11 139 180, 29.11 167 522, 6.12 203 010, 13.12 235 769. Helgetall: 56 503, 34 485, 30 073, 21 490, 26 990, 23 940. Rettet 18.12: Filmweb viser nå 235 769 per 13.12 (tidligere 235 771), så uke 50 er 32 759 (før 32 761). Rettet 17.12: Filmweb har justert totalen per 6.12 til 203 010 (tidligere 202 835), så uke 49 er 35 488 (før 35 313) og uke 50 er 32 761 (før 32 936). Uke 45–48 er regnet om fra kino.no-tall til Filmweb-tall 7.12 (små avvik, f.eks. 167 365 hos kino.no mot 167 522 hos Filmweb per 29.11).",
       kilde: "https://www.filmweb.no/kinotoppen",
       trailer: { url: "https://www.nfkino.no/film/julenissens-verksted", tekst: "Trailer hos Nordisk Film Kino" },
       anmeldelser: [
