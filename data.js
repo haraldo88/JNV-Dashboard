@@ -7,7 +7,7 @@
 
 window.JNV_DATA = {
   film: "Julenissens verksted",
-  oppdatert: "2026-12-19",
+  oppdatert: "2026-12-21",
 
   // Uker som vises i grafen (rekkefølge = x-aksen)
   uker: [
@@ -16,7 +16,8 @@ window.JNV_DATA = {
     { id: "2026-U47", navn: "Uke 47", periode: "16.–22. nov" },
     { id: "2026-U48", navn: "Uke 48", periode: "23.–29. nov" },
     { id: "2026-U49", navn: "Uke 49", periode: "30. nov–6. des" },
-    { id: "2026-U50", navn: "Uke 50", periode: "7.–13. des" }
+    { id: "2026-U50", navn: "Uke 50", periode: "7.–13. des" },
+    { id: "2026-U51", navn: "Uke 51", periode: "14.–20. des" }
   ],
 
   // Fast rekkefølge = fast farge per land. Ikke endre rekkefølgen.
@@ -26,8 +27,8 @@ window.JNV_DATA = {
       tittel: "Julenissens verksted",
       premiere: "2026-11-06",
       distributor: "Nordisk Film Distribusjon",
-      seere: { "2026-U45": 59719, "2026-U46": 40941, "2026-U47": 38520, "2026-U48": 28342, "2026-U49": 35488, "2026-U50": 32859 },
-      merknad: "Kilde: Filmweb Kinotoppen (helg). Filmweb gir «Totalt» akkumulert per søndag; ukas tall = differanse mot forrige søndag. Totalt per søndag: 8.11 59 719 (inkl. førpremierer), 15.11 100 660, 22.11 139 180, 29.11 167 522, 6.12 203 010, 13.12 235 869. Helgetall: 56 503, 34 485, 30 073, 21 490, 26 990, 23 940. Rettet 19.12: Filmweb viser nå 235 869 per 13.12 (tidligere 235 769), så uke 50 er 32 859 (før 32 759). Rettet 18.12: Filmweb viser nå 235 769 per 13.12 (tidligere 235 771), så uke 50 er 32 759 (før 32 761). Rettet 17.12: Filmweb har justert totalen per 6.12 til 203 010 (tidligere 202 835), så uke 49 er 35 488 (før 35 313) og uke 50 er 32 761 (før 32 936). Uke 45–48 er regnet om fra kino.no-tall til Filmweb-tall 7.12 (små avvik, f.eks. 167 365 hos kino.no mot 167 522 hos Filmweb per 29.11).",
+      seere: { "2026-U45": 59719, "2026-U46": 40941, "2026-U47": 38520, "2026-U48": 28342, "2026-U49": 35488, "2026-U50": 32859, "2026-U51": 30593 },
+      merknad: "Kilde: Filmweb Kinotoppen (helg). Filmweb gir «Totalt» akkumulert per søndag; ukas tall = differanse mot forrige søndag. Totalt per søndag: 8.11 59 719 (inkl. førpremierer), 15.11 100 660, 22.11 139 180, 29.11 167 522, 6.12 203 010, 13.12 235 869, 20.12 266 462. Helgetall: 56 503, 34 485, 30 073, 21 490, 26 990, 23 940, 21 088. Uke 51 = differanse (266 462 − 235 869) = 30 593. Rettet 19.12: Filmweb viser nå 235 869 per 13.12 (tidligere 235 769), så uke 50 er 32 859 (før 32 759). Rettet 18.12: Filmweb viser nå 235 769 per 13.12 (tidligere 235 771), så uke 50 er 32 759 (før 32 761). Rettet 17.12: Filmweb har justert totalen per 6.12 til 203 010 (tidligere 202 835), så uke 49 er 35 488 (før 35 313) og uke 50 er 32 761 (før 32 936). Uke 45–48 er regnet om fra kino.no-tall til Filmweb-tall 7.12 (små avvik, f.eks. 167 365 hos kino.no mot 167 522 hos Filmweb per 29.11).",
       kilde: "https://www.filmweb.no/kinotoppen",
       trailer: { url: "https://www.nfkino.no/film/julenissens-verksted", tekst: "Trailer hos Nordisk Film Kino" },
       anmeldelser: [
@@ -153,8 +154,8 @@ window.JNV_DATA = {
       tittel: "Warsztat Świętego Mikołaja",
       premiere: "2026-12-04",
       distributor: "Vivarto",
-      seere: { "2026-U48": 1588, "2026-U49": 8172, "2026-U50": 13262 },
-      merknad: "Tall fra KinoMetrics (anslag, ikke offisielt billettsalg). Uke 50 = summen av dagstallene 7.–13.12 (3 584 + 3 672 + 1 678 + 1 720 + 1 414 + 763 + 431 = 13 262). Totalt 23 022 per 13.12 (KinoMetrics viser 23 047 den 14.12, inkl. 25 fra 14.12 som ikke er endelig). Uke 49 = summen av dagstallene 1.–6.12: 519 + 896 + 1 536 + 3 336 (fre 4.12, premiere) + 655 + 1 230 = 8 172. Premierehelgen 4.–6.12: 5 221. Uke 48 = forhåndsvisninger fra 16.11 til og med 30.11 (1 588), lagt i én uke fordi KinoMetrics ikke viser dagstall så langt tilbake. 30.11 hører egentlig til uke 49. Regnet ut 10.12: totalt 18 694 per 9.12 (inkl. 9.12) − 1 678 (9.12) − 3 672 (8.12) − 3 584 (7.12) = 9 760 per 6.12, minus 8 172 = 1 588. Totalen per 6.12 stemmer dermed med KinoMetrics.",
+      seere: { "2026-U48": 1588, "2026-U49": 8172, "2026-U50": 13262, "2026-U51": 9081 },
+      merknad: "Tall fra KinoMetrics (anslag, ikke offisielt billettsalg). Uke 51 = summen av dagstallene 14.–20.12 (684 + 1 261 + 883 + 982 + 773 + 1 762 + 2 736 = 9 081). Totalt 32 103 per 20.12 etter dette (KinoMetrics viser 32 129 den 21.12, inkl. 21 fra 21.12 som ikke er endelig; resten er små justeringer). Uke 50 = summen av dagstallene 7.–13.12 (3 584 + 3 672 + 1 678 + 1 720 + 1 414 + 763 + 431 = 13 262). Totalt 23 022 per 13.12 (KinoMetrics viser 23 047 den 14.12, inkl. 25 fra 14.12 som ikke er endelig). Uke 49 = summen av dagstallene 1.–6.12: 519 + 896 + 1 536 + 3 336 (fre 4.12, premiere) + 655 + 1 230 = 8 172. Premierehelgen 4.–6.12: 5 221. Uke 48 = forhåndsvisninger fra 16.11 til og med 30.11 (1 588), lagt i én uke fordi KinoMetrics ikke viser dagstall så langt tilbake. 30.11 hører egentlig til uke 49. Regnet ut 10.12: totalt 18 694 per 9.12 (inkl. 9.12) − 1 678 (9.12) − 3 672 (8.12) − 3 584 (7.12) = 9 760 per 6.12, minus 8 172 = 1 588. Totalen per 6.12 stemmer dermed med KinoMetrics.",
       kilde: "https://kinometrics.pl/en/film/warsztat-swietego-mikolaja",
       trailer: { url: "https://www.youtube.com/watch?v=gjqPWUFwjKw", tekst: "YouTube (polsk)" },
       anmeldelser: [
