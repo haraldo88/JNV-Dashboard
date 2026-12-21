@@ -55,8 +55,8 @@ window.JNV_DATA = {
       tittel: "Santova čarovná dielňa",
       premiere: "2026-11-05",
       distributor: "Forum Film Slovakia",
-      seere: { "2026-U45": 5205, "2026-U46": 2875, "2026-U47": 2823, "2026-U48": 1843, "2026-U49": 6346, "2026-U50": 1430 },
-      merknad: "Tall fra UFD-listene (PDF) 12.11, 19.11 og 26.11. UFD-uker går torsdag–onsdag: uke 45 her = 5.–11.11, uke 46 = 12.–18.11, uke 47 = 19.–25.11, uke 48 = 26.11.–2.12 (kolonnen «Min. týždeň divákov»). Uke 48: 1 843 (helgen 26.–29.11: 1 087, nr. 9, 25 kinoer). Totalt 16 672 per 6.12. Uke 46 og 47 er rettet 1.12 (tidligere 2 587 og 2 568, som var helgetall/differanser). Rettet 15.12 fra UFD-lista 10.12 (PDF): uke 49 = hele UFD-uka 3.–9.12 (6 346, tidligere bare helgen 3 926). Uke 50 er bare helgen 10.–13.12 (1 430, nr. 10, 30 kinoer). Totalt 20 522 per 13.12.",
+      seere: { "2026-U45": 5205, "2026-U46": 2875, "2026-U47": 2823, "2026-U48": 1843, "2026-U49": 6346, "2026-U50": 1781, "2026-U51": 2106 },
+      merknad: "Tall fra UFD-listene (PDF) 12.11, 19.11 og 26.11. UFD-uker går torsdag–onsdag: uke 45 her = 5.–11.11, uke 46 = 12.–18.11, uke 47 = 19.–25.11, uke 48 = 26.11.–2.12 (kolonnen «Min. týždeň divákov»). Uke 48: 1 843 (helgen 26.–29.11: 1 087, nr. 9, 25 kinoer). Totalt 16 672 per 6.12. Uke 46 og 47 er rettet 1.12 (tidligere 2 587 og 2 568, som var helgetall/differanser). Rettet 15.12 fra UFD-lista 10.12 (PDF): uke 49 = hele UFD-uka 3.–9.12 (6 346, tidligere bare helgen 3 926). Totalt 20 522 per 13.12. Rettet 21.12 fra UFD-lista 17.12 (PDF): uke 50 = hele UFD-uka 10.–16.12 (1 781, tidligere bare helgen 1 430). Uke 51 er bare helgen 17.–20.12 (2 106, nr. 9, 37 kinoer). Totalt 22 979 per 20.12.",
       kilde: "https://www.ufd.sk/aktualny-top-20/",
       trailer: { url: "https://www.forumfilm.sk/santova-carovna-dielna", tekst: "Trailer hos Forum Film" },
       anmeldelser: [
@@ -71,8 +71,8 @@ window.JNV_DATA = {
       tittel: "Joulupukin salainen paja",
       premiere: "2026-11-13",
       distributor: "Nordisk Film Finland",
-      seere: { "2026-U46": 3506, "2026-U47": 3815, "2026-U48": 3061, "2026-U49": 3119, "2026-U50": 2873 },
-      merknad: "Uke 46: åpningshelgen 13.–15. nov (5. plass, 72 kinoer). Uke 47 = differanse i akkumulert (7 321 − 3 506); helgen 20.–22. nov: 2 796 (5. plass, 67 kinoer). Uke 48 = differanse (10 382 − 7 321) = 3 061; helgen 27.–29.11: 2 290 (8. plass, 72 kinoer), 10 382 totalt per 29.11 (bekreftet av SES Top 20 30.11). Uke 49 = differanse (13 501 − 10 382) = 3 119; helgen 4.–6.12: 2 196 (7. plass, 68 kinoer), 13 501 totalt per 6.12 (SES Top 20 7.12). Uke 50 = differanse (16 374 − 13 501) = 2 873; 16 374 totalt per 13.12, opplyst av brukeren 15.12.",
+      seere: { "2026-U46": 3506, "2026-U47": 3815, "2026-U48": 3061, "2026-U49": 3119, "2026-U50": 2873, "2026-U51": 2193 },
+      merknad: "Uke 46: åpningshelgen 13.–15. nov (5. plass, 72 kinoer). Uke 47 = differanse i akkumulert (7 321 − 3 506); helgen 20.–22. nov: 2 796 (5. plass, 67 kinoer). Uke 48 = differanse (10 382 − 7 321) = 3 061; helgen 27.–29.11: 2 290 (8. plass, 72 kinoer), 10 382 totalt per 29.11 (bekreftet av SES Top 20 30.11). Uke 49 = differanse (13 501 − 10 382) = 3 119; helgen 4.–6.12: 2 196 (7. plass, 68 kinoer), 13 501 totalt per 6.12 (SES Top 20 7.12). Uke 50 = differanse (16 374 − 13 501) = 2 873; 16 374 totalt per 13.12, opplyst av brukeren 15.12. Uke 51 = differanse (18 567 − 16 374) = 2 193; helgen 18.–20.12: 1 704 (9. plass, 61 kinoer), 18 567 totalt per 20.12 (SES Top 20 21.12).",
       kilde: "https://www.ses.fi/ajankohtaista/top-20-lapin-sota-palasi-itsenaisyyspaivan-naytoksilla-listakarkeen/",
       trailer: { url: "https://www.youtube.com/watch?v=X5Gf3rpxKhE", tekst: "YouTube (finsk)" },
       anmeldelser: [
@@ -120,7 +120,7 @@ window.JNV_DATA = {
       premiere: "2026-11-26",
       distributor: "Capelight Pictures",
       seere: { "2026-U48": 21407, "2026-U49": 28238, "2026-U50": 42223 },
-      merknad: "Tall fra insidekino.de (Top 20 Deutschland, helgen 26.–29.11): 19 527 besøk torsdag–søndag (nr. 10, 433 kinoer), 21 407 totalt per 29.11. Uke 48 = totalen, som også tar med 1 880 besøk før torsdag (trolig førpremierer). Uke 49 = differanse (49 645 − 21 407) = 28 238; 49 645 totalt per 6.12 («Besucher bis Sonntag», insidekino.de Top 20 uke 49, rettet 9.12; tidligere 49 366 opplyst av brukeren). Helgen 3.–6.12: 23 953 (nr. 10, 490 kinoer). Ikke bekreftet av FFA ennå. Uke 50 = differanse (91 868 − 49 645) = 42 223; 91 868 totalt per 13.12, opplyst av brukeren 15.12.",
+      merknad: "Tall fra insidekino.de (Top 20 Deutschland, helgen 26.–29.11): 19 527 besøk torsdag–søndag (nr. 10, 433 kinoer), 21 407 totalt per 29.11. Uke 48 = totalen, som også tar med 1 880 besøk før torsdag (trolig førpremierer). Uke 49 = differanse (49 645 − 21 407) = 28 238; 49 645 totalt per 6.12 («Besucher bis Sonntag», insidekino.de Top 20 uke 49, rettet 9.12; tidligere 49 366 opplyst av brukeren). Helgen 3.–6.12: 23 953 (nr. 10, 490 kinoer). Ikke bekreftet av FFA ennå. Uke 50 = differanse (91 868 − 49 645) = 42 223; 91 868 totalt per 13.12, opplyst av brukeren 15.12. Uke 50 bekreftet 21.12 av endelig insidekino-liste (helgen 10.–13.12: 34 143, nr. 10, 555 kinoer; 91 868 bis Sonntag).",
       kilde: "https://www.kino.de/film/julenissens-verksted--01KT65VK1F2M24J25WASA8M5WP",
       trailer: { url: "https://www.kino.de/film/julenissens-verksted--01KT65VK1F2M24J25WASA8M5WP", tekst: "Trailer hos kino.de" },
       anmeldelser: [
@@ -185,8 +185,8 @@ window.JNV_DATA = {
       tittel: "Santova kouzelná dílna",
       premiere: "2026-11-05",
       distributor: "Forum Film Czech",
-      seere: { "2026-U45": 4634, "2026-U46": 6052, "2026-U47": 2706, "2026-U48": 2041, "2026-U49": 2742, "2026-U50": 2040 },
-      merknad: "Tall fra UFD TOP 20 ČR (XLS per uke). Tsjekkiske uker går torsdag–onsdag: uke 45 her = 5.–11.11, uke 46 = 12.–18.11, uke 47 = 19.–25.11, uke 48 = 26.11.–2.12 («Min. týden diváci»). Åpningshelgen 5.–8.11: 4 088 (nr. 11, 90 kinoer). Uke 48: 2 041 (helgen 26.–29.11: 1 128, nr. 17, 41 kinoer). Totalt 16 873 per 6.12. Rettet 15.12 fra XLS uke 50: uke 49 = hele uka 3.–9.12 (2 742, tidligere bare helgen 1 440). Uke 50 er bare helgen 10.–13.12 (2 040, nr. 13, 53 kinoer). Totalt 20 244 per 13.12 (ukesummen her er 20 215; differansen på 29 er trolig førpremierer).",
+      seere: { "2026-U45": 4634, "2026-U46": 6052, "2026-U47": 2706, "2026-U48": 2041, "2026-U49": 2742, "2026-U50": 5345, "2026-U51": 6604 },
+      merknad: "Tall fra UFD TOP 20 ČR (XLS per uke). Tsjekkiske uker går torsdag–onsdag: uke 45 her = 5.–11.11, uke 46 = 12.–18.11, uke 47 = 19.–25.11, uke 48 = 26.11.–2.12 («Min. týden diváci»). Åpningshelgen 5.–8.11: 4 088 (nr. 11, 90 kinoer). Uke 48: 2 041 (helgen 26.–29.11: 1 128, nr. 17, 41 kinoer). Totalt 16 873 per 6.12. Rettet 15.12 fra XLS uke 50: uke 49 = hele uka 3.–9.12 (2 742, tidligere bare helgen 1 440). Totalt 20 244 per 13.12 (ukesummen her er 20 215; differansen på 29 er trolig førpremierer). Rettet 21.12 fra XLS uke 51: uke 50 = hele uka 10.–16.12 (5 345, tidligere bare helgen 2 040). Uke 51 er bare helgen 17.–20.12 (6 604, nr. 8, 81 kinoer). Totalt 30 153 per 20.12 (ukesummen her er 30 124; differansen på 29 er trolig førpremierer).",
       kilde: "https://ufd.cz/top-20-cr-prosinec-december-2026",
       trailer: { url: "https://www.youtube.com/watch?v=5UTKlmEG4Q4", tekst: "YouTube (tsjekkisk, Forum Film)" },
       anmeldelser: [
